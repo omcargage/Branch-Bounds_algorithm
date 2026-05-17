@@ -1,0 +1,251 @@
+"""
+Simple MPS parser using scipy and standard MPS reading.
+"""
+
+import os
+from pathlib import Path
+from dataclasses import dataclass
+from typing import List, Optional, Tuple
+import numpy as np
+from scipy.sparse import csr_matrix
+import gzip
+
+
+@dataclass
+class MIProblem:
+    """Container for loaded Mixed-Integer Programming problem."""
+    name: str
+    c: np.ndarray                          # Objective coefficients
+    A: csr_matrix                          # Constraint matrix (both eq and ineq)
+    b_lower: np.ndarray                    # Constraint lower bounds
+    b_upper: np.ndarray                    # Constraint upper bounds
+    col_lower: np.ndarray                  # Variable lower bounds
+    col_upper: np.ndarray                  # Variable upper bounds
+    integrality: List[str]                 # Variable types: 'C', 'I', 'B'
+    sense: str                             # 'minimize' or 'maximize'
+    num_variables: int
+    num_constraints: int
+
+
+def parse_mps_gz(filepath: str) -> MIProblem:
+    """
+    Parse MPS.GZ file manually and return problem structure.
+    
+    Args:
+        filepath: Path to .mps.gz file
+        
+    Returns:
+        MIProblem object
+    """
+    if not os.path.exists(filepath):
+        raise FileNotFoundError(f"File not found: {filepath}")
+    
+    # Read and decompress
+    with gzip.open(filepath, 'rb') as f:
+        lines = f.read().decode('utf-8').strip().split('\n')
+    
+    name = Path(filepath).stem
+    
+    # Parse MPS format
+    obj_name = None
+    variable_names = []
+    constraint_names = []
+    constraint_types = {}  # E=equality, L=<=, G=>=
+    
+    objective_coeffs = {}
+    constraint_matrix = {}  # (constraint_idx, var_idx) -> coefficient
+    constraint_rhs = {}
+    var_bounds = {}
+    
+    section = None
+    
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        i += 1
+        
+        # Skip empty lines and comments
+        if not line.strip() or line.startswith('*'):
+            continue
+        
+        # Section headers
+        if line.startswith('NAME'):
+            name = line.split()[1] if len(line.split()) > 1 else name
+            continue
+        
+        if line.startswith('ROWS'):
+            section = 'ROWS'
+            continue
+        elif line.startswith('COLUMNS'):
+            section = 'COLUMNS'
+            continue
+        elif line.startswith('RHS'):
+            section = 'RHS'
+            continue
+        elif line.startswith('BOUNDS'):
+            section = 'BOUNDS'
+            continue
+        elif line.startswith('ENDATA'):
+            break
+        
+        # Parse sections
+        if section == 'ROWS':
+            parts = line.split()
+            if len(parts) >= 2:
+                row_type = parts[0]
+                row_name = parts[1]
+                if row_type == 'N':
+                    obj_name = row_name
+                else:
+                    constraint_names.append(row_name)
+                    constraint_types[row_name] = row_type
+        
+        elif section == 'COLUMNS':
+            parts = line.split()
+            
+            # Skip MARKER lines (integer variable markers)
+            if len(parts) >= 2 and 'MARKER' in parts[1]:
+                continue
+            
+            if len(parts) >= 3:
+                var_name = parts[0]
+                if var_name not in variable_names:
+                    variable_names.append(var_name)
+                    var_bounds[var_name] = (0, float('inf'))
+                
+                # Parse coefficient pairs
+                for j in range(1, len(parts), 2):
+                    if j + 1 < len(parts):
+                        try:
+                            constr = parts[j]
+                            coeff = float(parts[j+1])
+                            
+                            if constr == obj_name:
+                                objective_coeffs[var_name] = coeff
+                            else:
+                                constr_idx = constraint_names.index(constr) if constr in constraint_names else -1
+                                var_idx = variable_names.index(var_name)
+                                if constr_idx >= 0:
+                                    constraint_matrix[(constr_idx, var_idx)] = coeff
+                        except (ValueError, IndexError):
+                            continue
+        
+        elif section == 'RHS':
+            parts = line.split()
+            if len(parts) >= 3:
+                # Parse RHS pairs
+                for j in range(1, len(parts), 2):
+                    if j + 1 < len(parts):
+                        constr = parts[j]
+                        rhs_val = float(parts[j+1])
+                        if constr in constraint_names:
+                            constraint_rhs[constr] = rhs_val
+        
+        elif section == 'BOUNDS':
+            parts = line.split()
+            if len(parts) >= 3:
+                bound_type = parts[0]
+                var_name = parts[2]
+                
+                if var_name not in var_bounds:
+                    var_bounds[var_name] = (0, float('inf'))
+                
+                if bound_type == 'LO':  # Lower bound
+                    val = float(parts[3]) if len(parts) > 3 else 0
+                    lower, upper = var_bounds[var_name]
+                    var_bounds[var_name] = (val, upper)
+                elif bound_type == 'UP':  # Upper bound
+                    val = float(parts[3]) if len(parts) > 3 else float('inf')
+                    lower, upper = var_bounds[var_name]
+                    var_bounds[var_name] = (lower, val)
+                elif bound_type == 'FX':  # Fixed
+                    val = float(parts[3]) if len(parts) > 3 else 0
+                    var_bounds[var_name] = (val, val)
+    
+    # Build problem structure
+    num_vars = len(variable_names)
+    num_constraints = len(constraint_names)
+    
+    # Objective
+    c = np.zeros(num_vars)
+    for i, var in enumerate(variable_names):
+        c[i] = objective_coeffs.get(var, 0)
+    
+    # Variable bounds
+    col_lower = np.zeros(num_vars)
+    col_upper = np.full(num_vars, float('inf'))
+    for i, var in enumerate(variable_names):
+        lower, upper = var_bounds.get(var, (0, float('inf')))
+        col_lower[i] = lower
+        col_upper[i] = upper if upper != float('inf') else 1e20  # Cap infinity
+    
+    # Constraint bounds
+    b_lower = np.zeros(num_constraints)
+    b_upper = np.zeros(num_constraints)
+    for i, constr in enumerate(constraint_names):
+        ctype = constraint_types.get(constr, 'L')
+        rhs = constraint_rhs.get(constr, 0)
+        
+        if ctype == 'E':  # Equality
+            b_lower[i] = rhs
+            b_upper[i] = rhs
+        elif ctype == 'L':  # <=
+            b_lower[i] = -1e20
+            b_upper[i] = rhs
+        elif ctype == 'G':  # >=
+            b_lower[i] = rhs
+            b_upper[i] = 1e20
+    
+    # Build constraint matrix
+    row_indices = []
+    col_indices = []
+    data = []
+    
+    for (row, col), val in constraint_matrix.items():
+        row_indices.append(row)
+        col_indices.append(col)
+        data.append(val)
+    
+    A = csr_matrix((data, (row_indices, col_indices)), shape=(num_constraints, num_vars))
+    
+    # Detect variable types (assume binary if 0-1 bounds)
+    integrality = []
+    for i in range(num_vars):
+        if col_lower[i] == col_upper[i]:
+            integrality.append('C')  # Fixed
+        elif col_lower[i] == 0 and col_upper[i] == 1:
+            integrality.append('B')  # Binary
+        else:
+            integrality.append('C')  # Continuous
+    
+    problem = MIProblem(
+        name=name,
+        c=c,
+        A=A,
+        b_lower=b_lower,
+        b_upper=b_upper,
+        col_lower=col_lower,
+        col_upper=col_upper,
+        integrality=integrality,
+        sense='minimize',
+        num_variables=num_vars,
+        num_constraints=num_constraints
+    )
+    
+    return problem
+
+
+if __name__ == "__main__":
+    benchmark_dir = Path(__file__).parent.parent / "benchmark"
+    mps_file = list(benchmark_dir.glob("*.mps.gz"))[0]
+    
+    print(f"Parsing: {mps_file.name}")
+    problem = parse_mps_gz(str(mps_file))
+    
+    print(f"\n📊 Problem: {problem.name}")
+    print(f"  Variables: {problem.num_variables}")
+    print(f"  Constraints: {problem.num_constraints}")
+    print(f"  Objective sense: {problem.sense}")
+    print(f"  Variable types: {set(problem.integrality)}")
+    print(f"  Binary variables: {sum(1 for t in problem.integrality if t == 'B')}")
+    print(f"  Continuous variables: {sum(1 for t in problem.integrality if t == 'C')}")
