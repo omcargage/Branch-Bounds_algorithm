@@ -1,0 +1,44 @@
+{
+    "name": "Facility Selection",
+    "sense": "minimize",
+    "num_variables": 5,
+    "num_constraints": 3,
+    "objective": [12, 10, 8, 4, 3],
+    "variables": [
+      {"name": "x[0]", "lower": 0, "upper": 1, "type": "binary"},
+      {"name": "x[1]", "lower": 0, "upper": 1, "type": "binary"},
+      {"name": "x[2]", "lower": 0, "upper": 1, "type": "binary"},
+      {"name": "x[3]", "lower": 0, "upper": 10, "type": "integer"},
+      {"name": "x[4]", "lower": 0, "upper": 10, "type": "integer"}
+    ],
+    "constraints": [
+      {
+        "name": "Demand",
+        "type": ">=",
+        "coefficients": [0, 0, 0, 1, 1],
+        "rhs": 8
+      },
+      {
+        "name": "Capacity1",
+        "type": "<=",
+        "coefficients": [-10, 0, 0, 1, 0],
+        "rhs": 0
+      },
+      {
+        "name": "Capacity2",
+        "type": "<=",
+        "coefficients": [0, -10, 0, 0, 1],
+        "rhs": 0
+      }
+    ],
+  "solution": {
+    "objective_value": 34,
+    "variables": {
+      "x[0]": 1,
+      "x[1]": 0,
+      "x[2]": 0,
+      "x[3]": 8,
+      "x[4]": 0
+    }
+  }
+}

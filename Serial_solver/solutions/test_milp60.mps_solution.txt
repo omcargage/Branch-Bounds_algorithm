@@ -1,0 +1,5 @@
+Instance: test_milp60.mps
+Optimal Solution: 0.000000
+Gap: 0.00%
+Total Nodes Explored: 1
+Total Time: 9.63s

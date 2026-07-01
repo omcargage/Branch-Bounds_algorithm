@@ -1,0 +1,1751 @@
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ sbatch submit_job.sh
+Submitted batch job 19468
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:03      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:07      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:08      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:08      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:09      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:10      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:10      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       0:11      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       3:25      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       3:26      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       3:27      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       3:28      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       7:52      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19468     short bnb_para shahrukh  R       7:54      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ scancel -u shahrukh.anjum
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ sbatch submit_job.sh
+Submitted batch job 19469
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+pip        26.1.2
+scipy      1.15.3
+setuptools 65.5.0
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+
+======================================================================
+MPI Parallel Branch-and-Bound Solver running...
+======================================================================
+Problem: gen-ip054
+Total MPI Processes (Ranks): 48
+Instance File: gen-ip054.mps.gz
+Time Limit: NONE
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+Nodes:       1 | LB:    6775.50 | UB:    7141.40 | Gap:   5.40% | Q:      3 | Time: 00:00:02 | Speed:     0.4 nodes/s
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+Nodes:   14384 | LB:    6782.82 | UB:    6840.97 | Gap:   0.86% | Q:  13897 | Time: 00:00:07 | Speed:  1979.7 nodes/s
+Nodes:   31889 | LB:    6784.96 | UB:    6840.97 | Gap:   0.83% | Q:  29466 | Time: 00:00:12 | Speed:  2598.8 nodes/s
+Nodes:   58153 | LB:    6786.54 | UB:    6840.97 | Gap:   0.80% | Q:  50948 | Time: 00:00:17 | Speed:  3365.6 nodes/s
+Nodes:   75697 | LB:    6787.34 | UB:    6840.97 | Gap:   0.79% | Q:  64407 | Time: 00:00:22 | Speed:  3397.3 nodes/s
+Nodes:  101647 | LB:    6788.24 | UB:    6840.97 | Gap:   0.78% | Q:  83238 | Time: 00:00:27 | Speed:  3725.5 nodes/s
+Nodes:  118950 | LB:    6788.72 | UB:    6840.97 | Gap:   0.77% | Q:  95114 | Time: 00:00:32 | Speed:  3683.1 nodes/s
+Nodes:  144564 | LB:    6789.34 | UB:    6840.97 | Gap:   0.76% | Q: 112058 | Time: 00:00:37 | Speed:  3875.9 nodes/s
+Nodes:  161784 | LB:    6789.72 | UB:    6840.97 | Gap:   0.75% | Q: 123036 | Time: 00:00:42 | Speed:  3824.4 nodes/s
+Nodes:  187245 | LB:    6790.21 | UB:    6840.97 | Gap:   0.75% | Q: 138776 | Time: 00:00:47 | Speed:  3957.8 nodes/s
+Nodes:  204397 | LB:    6790.48 | UB:    6840.97 | Gap:   0.74% | Q: 148998 | Time: 00:00:52 | Speed:  3906.8 nodes/s
+Nodes:  229774 | LB:    6790.92 | UB:    6840.97 | Gap:   0.74% | Q: 163266 | Time: 00:00:57 | Speed:  4007.9 nodes/s
+Nodes:  246790 | LB:    6791.16 | UB:    6840.97 | Gap:   0.73% | Q: 172520 | Time: 00:01:02 | Speed:  3958.9 nodes/s
+Nodes:  272194 | LB:    6791.51 | UB:    6840.97 | Gap:   0.73% | Q: 185925 | Time: 00:01:07 | Speed:  4041.8 nodes/s
+Nodes:  289290 | LB:    6791.75 | UB:    6840.97 | Gap:   0.72% | Q: 194667 | Time: 00:01:12 | Speed:  3998.3 nodes/s
+Nodes:  314732 | LB:    6792.07 | UB:    6840.97 | Gap:   0.72% | Q: 206774 | Time: 00:01:17 | Speed:  4068.4 nodes/s
+Nodes:  331827 | LB:    6792.26 | UB:    6840.97 | Gap:   0.72% | Q: 214859 | Time: 00:01:22 | Speed:  4028.3 nodes/s
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ scancel -u shahrukh.anjum
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ sbatch submit_job.sh
+Submitted batch job 19470
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19470     short bnb_para shahrukh PD       0:00      2 (Resources)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19470     short bnb_para shahrukh PD       0:00      2 (Resources)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19470     short bnb_para shahrukh PD       0:00      2 (Resources)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19470     short bnb_para shahrukh PD       0:00      2 (Resources)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ scancel -u shahrukh.anjum
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ sbatch submit_job.sh
+Submitted batch job 19471
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19471     short bnb_para shahrukh  R       0:01      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19471     short bnb_para shahrukh  R       0:03      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+Nodes:       1 | LB:    6775.50 | UB:    7141.40 | Gap:   5.40% | Q:      3 | Time: 00:00:02 | Speed:     0.4 nodes/s
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+Nodes:   14546 | LB:    6782.88 | UB:    6840.97 | Gap:   0.86% | Q:  14051 | Time: 00:00:07 | Speed:  1959.9 nodes/s
+Nodes:   32047 | LB:    6784.97 | UB:    6840.97 | Gap:   0.83% | Q:  29612 | Time: 00:00:12 | Speed:  2579.4 nodes/s
+Nodes:   58259 | LB:    6786.55 | UB:    6840.97 | Gap:   0.80% | Q:  51021 | Time: 00:00:17 | Speed:  3342.9 nodes/s
+Nodes:   75781 | LB:    6787.34 | UB:    6840.97 | Gap:   0.79% | Q:  64452 | Time: 00:00:22 | Speed:  3378.1 nodes/s
+Nodes:  101673 | LB:    6788.24 | UB:    6840.97 | Gap:   0.78% | Q:  83170 | Time: 00:00:27 | Speed:  3705.8 nodes/s
+Nodes:  118980 | LB:    6788.73 | UB:    6840.97 | Gap:   0.77% | Q:  95158 | Time: 00:00:32 | Speed:  3667.6 nodes/s
+Nodes:  144520 | LB:    6789.35 | UB:    6840.97 | Gap:   0.76% | Q: 112064 | Time: 00:00:37 | Speed:  3859.5 nodes/s
+Nodes:  161755 | LB:    6789.72 | UB:    6840.97 | Gap:   0.75% | Q: 123164 | Time: 00:00:42 | Speed:  3810.0 nodes/s
+Nodes:  187205 | LB:    6790.21 | UB:    6840.97 | Gap:   0.75% | Q: 138879 | Time: 00:00:47 | Speed:  3944.1 nodes/s
+Nodes:  204312 | LB:    6790.47 | UB:    6840.97 | Gap:   0.74% | Q: 149125 | Time: 00:00:52 | Speed:  3893.7 nodes/s
+Nodes:  229693 | LB:    6790.91 | UB:    6840.97 | Gap:   0.74% | Q: 163453 | Time: 00:00:57 | Speed:  3996.6 nodes/s
+Nodes:  246742 | LB:    6791.16 | UB:    6840.97 | Gap:   0.73% | Q: 172721 | Time: 00:01:02 | Speed:  3949.1 nodes/s
+Nodes:  272132 | LB:    6791.51 | UB:    6840.97 | Gap:   0.73% | Q: 186011 | Time: 00:01:07 | Speed:  4032.5 nodes/s
+Nodes:  289202 | LB:    6791.75 | UB:    6840.97 | Gap:   0.72% | Q: 194794 | Time: 00:01:12 | Speed:  3989.8 nodes/s
+Nodes:  314668 | LB:    6792.06 | UB:    6840.97 | Gap:   0.72% | Q: 206963 | Time: 00:01:17 | Speed:  4060.6 nodes/s
+Nodes:  331759 | LB:    6792.26 | UB:    6840.97 | Gap:   0.72% | Q: 215091 | Time: 00:01:22 | Speed:  4021.3 nodes/s
+Nodes:  357016 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226306 | Time: 00:01:27 | Speed:  4080.0 nodes/s
+Nodes:  373937 | LB:    6792.71 | UB:    6840.97 | Gap:   0.71% | Q: 233851 | Time: 00:01:32 | Speed:  4042.3 nodes/s
+Nodes:  399127 | LB:    6792.96 | UB:    6840.97 | Gap:   0.71% | Q: 244522 | Time: 00:01:37 | Speed:  4093.3 nodes/s
+Nodes:  416069 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251590 | Time: 00:01:42 | Speed:  4058.7 nodes/s
+Nodes:  441237 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261821 | Time: 00:01:47 | Speed:  4104.0 nodes/s
+Nodes:  458150 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268446 | Time: 00:01:52 | Speed:  4071.7 nodes/s
+Nodes:  483337 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277979 | Time: 00:01:57 | Speed:  4112.7 nodes/s
+Nodes:  500247 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 284034 | Time: 00:02:02 | Speed:  4082.7 nodes/s
+Nodes:  525472 | LB:    6794.03 | UB:    6840.97 | Gap:   0.69% | Q: 292684 | Time: 00:02:07 | Speed:  4120.2 nodes/s
+Nodes:  542399 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298674 | Time: 00:02:12 | Speed:  4092.3 nodes/s
+Nodes:  567409 | LB:    6794.36 | UB:    6840.97 | Gap:   0.69% | Q: 307212 | Time: 00:02:17 | Speed:  4125.2 nodes/s
+Nodes:  584216 | LB:    6794.48 | UB:    6840.97 | Gap:   0.68% | Q: 313105 | Time: 00:02:22 | Speed:  4098.3 nodes/s
+Nodes:  609265 | LB:    6794.64 | UB:    6840.97 | Gap:   0.68% | Q: 321435 | Time: 00:02:27 | Speed:  4129.0 nodes/s
+Nodes:  626142 | LB:    6794.75 | UB:    6840.97 | Gap:   0.68% | Q: 327094 | Time: 00:02:32 | Speed:  4104.1 nodes/s
+Nodes:  651170 | LB:    6794.92 | UB:    6840.97 | Gap:   0.68% | Q: 335386 | Time: 00:02:37 | Speed:  4132.7 nodes/s
+Nodes:  667998 | LB:    6795.01 | UB:    6840.97 | Gap:   0.68% | Q: 340915 | Time: 00:02:42 | Speed:  4108.9 nodes/s
+Nodes:  692950 | LB:    6795.16 | UB:    6840.97 | Gap:   0.67% | Q: 348759 | Time: 00:02:47 | Speed:  4135.2 nodes/s
+Nodes:  709765 | LB:    6795.26 | UB:    6840.97 | Gap:   0.67% | Q: 354146 | Time: 00:02:52 | Speed:  4112.7 nodes/s
+Nodes:  734588 | LB:    6795.40 | UB:    6840.97 | Gap:   0.67% | Q: 361350 | Time: 00:02:57 | Speed:  4136.5 nodes/s
+Nodes:  751321 | LB:    6795.49 | UB:    6840.97 | Gap:   0.67% | Q: 366100 | Time: 00:03:02 | Speed:  4114.8 nodes/s
+Nodes:  776154 | LB:    6795.62 | UB:    6840.97 | Gap:   0.67% | Q: 373266 | Time: 00:03:07 | Speed:  4137.3 nodes/s
+Nodes:  792837 | LB:    6795.71 | UB:    6840.97 | Gap:   0.67% | Q: 378075 | Time: 00:03:12 | Speed:  4116.4 nodes/s
+Nodes:  817668 | LB:    6795.84 | UB:    6840.97 | Gap:   0.66% | Q: 384738 | Time: 00:03:17 | Speed:  4137.7 nodes/s
+Nodes:  834362 | LB:    6795.93 | UB:    6840.97 | Gap:   0.66% | Q: 389326 | Time: 00:03:22 | Speed:  4117.9 nodes/s
+Nodes:  859135 | LB:    6796.05 | UB:    6840.97 | Gap:   0.66% | Q: 396062 | Time: 00:03:27 | Speed:  4138.0 nodes/s
+Nodes:  875776 | LB:    6796.14 | UB:    6840.97 | Gap:   0.66% | Q: 400398 | Time: 00:03:32 | Speed:  4118.8 nodes/s
+Nodes:  900524 | LB:    6796.26 | UB:    6840.97 | Gap:   0.66% | Q: 406440 | Time: 00:03:37 | Speed:  4137.9 nodes/s
+Nodes:  917176 | LB:    6796.33 | UB:    6840.97 | Gap:   0.66% | Q: 410878 | Time: 00:03:42 | Speed:  4119.7 nodes/s
+Nodes:  941947 | LB:    6796.45 | UB:    6840.97 | Gap:   0.66% | Q: 416730 | Time: 00:03:47 | Speed:  4137.8 nodes/s
+Nodes:  958582 | LB:    6796.52 | UB:    6840.97 | Gap:   0.65% | Q: 420579 | Time: 00:03:52 | Speed:  4120.2 nodes/s
+Nodes:  983267 | LB:    6796.64 | UB:    6840.97 | Gap:   0.65% | Q: 425963 | Time: 00:03:57 | Speed:  4137.4 nodes/s
+Nodes:  999907 | LB:    6796.71 | UB:    6840.97 | Gap:   0.65% | Q: 429860 | Time: 00:04:02 | Speed:  4120.7 nodes/s
+Nodes: 1024701 | LB:    6796.82 | UB:    6840.97 | Gap:   0.65% | Q: 435397 | Time: 00:04:07 | Speed:  4137.5 nodes/s
+Nodes: 1041366 | LB:    6796.89 | UB:    6840.97 | Gap:   0.65% | Q: 439024 | Time: 00:04:12 | Speed:  4121.4 nodes/s
+Nodes: 1066096 | LB:    6796.99 | UB:    6840.97 | Gap:   0.65% | Q: 444541 | Time: 00:04:17 | Speed:  4137.3 nodes/s
+Nodes: 1082678 | LB:    6797.05 | UB:    6840.97 | Gap:   0.65% | Q: 448032 | Time: 00:04:22 | Speed:  4121.7 nodes/s
+Nodes: 1107287 | LB:    6797.16 | UB:    6840.97 | Gap:   0.64% | Q: 453055 | Time: 00:04:27 | Speed:  4136.4 nodes/s
+Nodes: 1123832 | LB:    6797.23 | UB:    6840.97 | Gap:   0.64% | Q: 456453 | Time: 00:04:32 | Speed:  4121.1 nodes/s
+Nodes: 1148539 | LB:    6797.33 | UB:    6840.97 | Gap:   0.64% | Q: 461476 | Time: 00:04:37 | Speed:  4135.8 nodes/s
+Nodes: 1165152 | LB:    6797.39 | UB:    6840.97 | Gap:   0.64% | Q: 464566 | Time: 00:04:42 | Speed:  4121.3 nodes/s
+Nodes: 1189758 | LB:    6797.48 | UB:    6840.97 | Gap:   0.64% | Q: 468878 | Time: 00:04:47 | Speed:  4135.1 nodes/s
+Nodes: 1206273 | LB:    6797.54 | UB:    6840.97 | Gap:   0.64% | Q: 471904 | Time: 00:04:52 | Speed:  4120.7 nodes/s
+Nodes: 1230723 | LB:    6797.63 | UB:    6840.97 | Gap:   0.64% | Q: 475963 | Time: 00:04:57 | Speed:  4133.6 nodes/s
+Nodes: 1247201 | LB:    6797.68 | UB:    6840.97 | Gap:   0.64% | Q: 479188 | Time: 00:05:02 | Speed:  4119.7 nodes/s
+Nodes: 1271796 | LB:    6797.78 | UB:    6840.97 | Gap:   0.64% | Q: 483478 | Time: 00:05:07 | Speed:  4132.6 nodes/s
+Nodes: 1288253 | LB:    6797.84 | UB:    6840.97 | Gap:   0.63% | Q: 486014 | Time: 00:05:12 | Speed:  4119.1 nodes/s
+Nodes: 1312703 | LB:    6797.93 | UB:    6840.97 | Gap:   0.63% | Q: 489702 | Time: 00:05:17 | Speed:  4131.2 nodes/s
+Nodes: 1329200 | LB:    6797.99 | UB:    6840.97 | Gap:   0.63% | Q: 492225 | Time: 00:05:22 | Speed:  4118.2 nodes/s
+Nodes: 1353670 | LB:    6798.08 | UB:    6840.97 | Gap:   0.63% | Q: 496118 | Time: 00:05:27 | Speed:  4130.0 nodes/s
+Nodes: 1370138 | LB:    6798.13 | UB:    6840.97 | Gap:   0.63% | Q: 498145 | Time: 00:05:32 | Speed:  4117.3 nodes/s
+Nodes: 1394668 | LB:    6798.21 | UB:    6840.97 | Gap:   0.63% | Q: 501434 | Time: 00:05:37 | Speed:  4129.0 nodes/s
+Nodes: 1411144 | LB:    6798.26 | UB:    6840.97 | Gap:   0.63% | Q: 503570 | Time: 00:05:42 | Speed:  4116.7 nodes/s
+Nodes: 1435761 | LB:    6798.35 | UB:    6840.97 | Gap:   0.63% | Q: 506888 | Time: 00:05:47 | Speed:  4128.2 nodes/s
+Nodes: 1452154 | LB:    6798.40 | UB:    6840.97 | Gap:   0.63% | Q: 508787 | Time: 00:05:52 | Speed:  4116.1 nodes/s
+Nodes: 1476585 | LB:    6798.48 | UB:    6840.97 | Gap:   0.62% | Q: 511922 | Time: 00:05:57 | Speed:  4126.8 nodes/s
+Nodes: 1493024 | LB:    6798.53 | UB:    6840.97 | Gap:   0.62% | Q: 513899 | Time: 00:06:02 | Speed:  4115.1 nodes/s
+Nodes: 1517472 | LB:    6798.60 | UB:    6840.97 | Gap:   0.62% | Q: 516469 | Time: 00:06:07 | Speed:  4125.6 nodes/s
+Nodes: 1533956 | LB:    6798.65 | UB:    6840.97 | Gap:   0.62% | Q: 518192 | Time: 00:06:12 | Speed:  4114.4 nodes/s
+Nodes: 1558322 | LB:    6798.73 | UB:    6840.97 | Gap:   0.62% | Q: 520865 | Time: 00:06:17 | Speed:  4124.4 nodes/s
+Nodes: 1574987 | LB:    6798.77 | UB:    6840.97 | Gap:   0.62% | Q: 522456 | Time: 00:06:22 | Speed:  4114.0 nodes/s
+Nodes: 1598931 | LB:    6798.84 | UB:    6840.97 | Gap:   0.62% | Q: 525106 | Time: 00:06:27 | Speed:  4122.6 nodes/s
+Nodes: 1615616 | LB:    6798.89 | UB:    6840.97 | Gap:   0.62% | Q: 526740 | Time: 00:06:32 | Speed:  4112.6 nodes/s
+Nodes: 1639547 | LB:    6798.96 | UB:    6840.97 | Gap:   0.62% | Q: 529451 | Time: 00:06:37 | Speed:  4121.0 nodes/s
+Nodes: 1656385 | LB:    6799.01 | UB:    6840.97 | Gap:   0.62% | Q: 531306 | Time: 00:06:42 | Speed:  4111.6 nodes/s
+Nodes: 1679945 | LB:    6799.08 | UB:    6840.97 | Gap:   0.62% | Q: 533698 | Time: 00:06:47 | Speed:  4118.9 nodes/s
+Nodes: 1696932 | LB:    6799.13 | UB:    6840.97 | Gap:   0.62% | Q: 535181 | Time: 00:06:52 | Speed:  4110.1 nodes/s
+Nodes: 1720155 | LB:    6799.20 | UB:    6840.97 | Gap:   0.61% | Q: 537308 | Time: 00:06:57 | Speed:  4116.4 nodes/s
+Nodes: 1737543 | LB:    6799.24 | UB:    6840.97 | Gap:   0.61% | Q: 538819 | Time: 00:07:02 | Speed:  4108.8 nodes/s
+Nodes: 1760252 | LB:    6799.31 | UB:    6840.97 | Gap:   0.61% | Q: 541299 | Time: 00:07:07 | Speed:  4113.9 nodes/s
+Nodes: 1778119 | LB:    6799.35 | UB:    6840.97 | Gap:   0.61% | Q: 542869 | Time: 00:07:12 | Speed:  4107.6 nodes/s
+Nodes: 1800540 | LB:    6799.42 | UB:    6840.97 | Gap:   0.61% | Q: 545167 | Time: 00:07:17 | Speed:  4111.8 nodes/s
+Nodes: 1818734 | LB:    6799.47 | UB:    6840.97 | Gap:   0.61% | Q: 546678 | Time: 00:07:22 | Speed:  4106.4 nodes/s
+Nodes: 1840816 | LB:    6799.53 | UB:    6840.97 | Gap:   0.61% | Q: 548659 | Time: 00:07:27 | Speed:  4109.9 nodes/s
+Nodes: 1859169 | LB:    6799.57 | UB:    6840.97 | Gap:   0.61% | Q: 550104 | Time: 00:07:32 | Speed:  4104.9 nodes/s
+Nodes: 1880295 | LB:    6799.64 | UB:    6840.97 | Gap:   0.61% | Q: 551989 | Time: 00:07:37 | Speed:  4106.2 nodes/s
+Nodes: 1899576 | LB:    6799.68 | UB:    6840.97 | Gap:   0.61% | Q: 552931 | Time: 00:07:42 | Speed:  4103.5 nodes/s
+Nodes: 1920117 | LB:    6799.75 | UB:    6840.97 | Gap:   0.61% | Q: 554392 | Time: 00:07:47 | Speed:  4103.4 nodes/s
+Nodes: 1939823 | LB:    6799.79 | UB:    6840.97 | Gap:   0.61% | Q: 555547 | Time: 00:07:52 | Speed:  4101.7 nodes/s
+Nodes: 1959248 | LB:    6799.86 | UB:    6840.97 | Gap:   0.60% | Q: 556999 | Time: 00:07:57 | Speed:  4099.4 nodes/s
+Nodes: 1980047 | LB:    6799.90 | UB:    6840.97 | Gap:   0.60% | Q: 558446 | Time: 00:08:02 | Speed:  4100.0 nodes/s
+Nodes: 1998633 | LB:    6799.96 | UB:    6840.97 | Gap:   0.60% | Q: 560310 | Time: 00:08:07 | Speed:  4096.1 nodes/s
+Nodes: 2020299 | LB:    6800.00 | UB:    6840.97 | Gap:   0.60% | Q: 561709 | Time: 00:08:12 | Speed:  4098.4 nodes/s
+Nodes: 2038190 | LB:    6800.04 | UB:    6840.97 | Gap:   0.60% | Q: 563261 | Time: 00:08:17 | Speed:  4093.2 nodes/s
+Nodes: 2060485 | LB:    6800.10 | UB:    6840.97 | Gap:   0.60% | Q: 564375 | Time: 00:08:22 | Speed:  4096.8 nodes/s
+Nodes: 2078054 | LB:    6800.14 | UB:    6840.97 | Gap:   0.60% | Q: 566081 | Time: 00:08:27 | Speed:  4091.0 nodes/s
+Nodes: 2100888 | LB:    6800.20 | UB:    6840.97 | Gap:   0.60% | Q: 567859 | Time: 00:08:32 | Speed:  4095.6 nodes/s
+Nodes: 2117890 | LB:    6800.24 | UB:    6840.97 | Gap:   0.60% | Q: 568799 | Time: 00:08:37 | Speed:  4088.8 nodes/s
+Nodes: 2140968 | LB:    6800.30 | UB:    6840.97 | Gap:   0.60% | Q: 570255 | Time: 00:08:42 | Speed:  4093.8 nodes/s
+Nodes: 2157969 | LB:    6800.34 | UB:    6840.97 | Gap:   0.60% | Q: 571298 | Time: 00:08:47 | Speed:  4087.3 nodes/s
+Nodes: 2181120 | LB:    6800.40 | UB:    6840.97 | Gap:   0.60% | Q: 572795 | Time: 00:08:52 | Speed:  4092.4 nodes/s
+Nodes: 2197815 | LB:    6800.44 | UB:    6840.97 | Gap:   0.60% | Q: 574150 | Time: 00:08:57 | Speed:  4085.3 nodes/s
+Nodes: 2221105 | LB:    6800.50 | UB:    6840.97 | Gap:   0.60% | Q: 575467 | Time: 00:09:02 | Speed:  4090.5 nodes/s
+Nodes: 2237430 | LB:    6800.54 | UB:    6840.97 | Gap:   0.59% | Q: 576633 | Time: 00:09:07 | Speed:  4083.0 nodes/s
+Nodes: 2261181 | LB:    6800.59 | UB:    6840.97 | Gap:   0.59% | Q: 578208 | Time: 00:09:12 | Speed:  4089.0 nodes/s
+Nodes: 2277482 | LB:    6800.63 | UB:    6840.97 | Gap:   0.59% | Q: 579230 | Time: 00:09:17 | Speed:  4081.5 nodes/s
+Nodes: 2301312 | LB:    6800.68 | UB:    6840.97 | Gap:   0.59% | Q: 581036 | Time: 00:09:22 | Speed:  4087.6 nodes/s
+Nodes: 2317458 | LB:    6800.72 | UB:    6840.97 | Gap:   0.59% | Q: 582028 | Time: 00:09:27 | Speed:  4080.0 nodes/s
+Nodes: 2340959 | LB:    6800.77 | UB:    6840.97 | Gap:   0.59% | Q: 583509 | Time: 00:09:33 | Speed:  4085.4 nodes/s
+Nodes: 2357163 | LB:    6800.80 | UB:    6840.97 | Gap:   0.59% | Q: 584654 | Time: 00:09:38 | Speed:  4078.0 nodes/s
+Nodes: 2380876 | LB:    6800.86 | UB:    6840.97 | Gap:   0.59% | Q: 586132 | Time: 00:09:43 | Speed:  4083.7 nodes/s
+Nodes: 2396997 | LB:    6800.89 | UB:    6840.97 | Gap:   0.59% | Q: 587540 | Time: 00:09:48 | Speed:  4076.3 nodes/s
+Nodes: 2420788 | LB:    6800.95 | UB:    6840.97 | Gap:   0.59% | Q: 588811 | Time: 00:09:53 | Speed:  4082.0 nodes/s
+Nodes: 2436750 | LB:    6800.98 | UB:    6840.97 | Gap:   0.59% | Q: 589945 | Time: 00:09:58 | Speed:  4074.6 nodes/s
+Nodes: 2460447 | LB:    6801.03 | UB:    6840.97 | Gap:   0.59% | Q: 590985 | Time: 00:10:03 | Speed:  4080.1 nodes/s
+Nodes: 2476540 | LB:    6801.07 | UB:    6840.97 | Gap:   0.59% | Q: 592219 | Time: 00:10:08 | Speed:  4072.9 nodes/s
+Nodes: 2500320 | LB:    6801.12 | UB:    6840.97 | Gap:   0.59% | Q: 593659 | Time: 00:10:13 | Speed:  4078.5 nodes/s
+Nodes: 2516232 | LB:    6801.15 | UB:    6840.97 | Gap:   0.59% | Q: 594805 | Time: 00:10:18 | Speed:  4071.1 nodes/s
+Nodes: 2540116 | LB:    6801.19 | UB:    6840.97 | Gap:   0.58% | Q: 596906 | Time: 00:10:23 | Speed:  4076.8 nodes/s
+Nodes: 2556015 | LB:    6801.23 | UB:    6840.97 | Gap:   0.58% | Q: 598141 | Time: 00:10:28 | Speed:  4069.6 nodes/s
+Nodes: 2579696 | LB:    6801.28 | UB:    6840.97 | Gap:   0.58% | Q: 599763 | Time: 00:10:33 | Speed:  4074.8 nodes/s
+Nodes: 2595804 | LB:    6801.31 | UB:    6840.97 | Gap:   0.58% | Q: 600988 | Time: 00:10:38 | Speed:  4068.1 nodes/s
+Nodes: 2619516 | LB:    6801.36 | UB:    6840.97 | Gap:   0.58% | Q: 602466 | Time: 00:10:43 | Speed:  4073.3 nodes/s
+Nodes: 2635460 | LB:    6801.39 | UB:    6840.97 | Gap:   0.58% | Q: 603563 | Time: 00:10:48 | Speed:  4066.4 nodes/s
+Nodes: 2659245 | LB:    6801.44 | UB:    6840.97 | Gap:   0.58% | Q: 605112 | Time: 00:10:53 | Speed:  4071.6 nodes/s
+Nodes: 2674993 | LB:    6801.47 | UB:    6840.97 | Gap:   0.58% | Q: 605736 | Time: 00:10:58 | Speed:  4064.6 nodes/s
+Nodes: 2698798 | LB:    6801.53 | UB:    6840.97 | Gap:   0.58% | Q: 607301 | Time: 00:11:03 | Speed:  4069.8 nodes/s
+Nodes: 2714699 | LB:    6801.56 | UB:    6840.97 | Gap:   0.58% | Q: 608242 | Time: 00:11:08 | Speed:  4063.1 nodes/s
+Nodes: 2738424 | LB:    6801.61 | UB:    6840.97 | Gap:   0.58% | Q: 609485 | Time: 00:11:13 | Speed:  4068.1 nodes/s
+Nodes: 2754427 | LB:    6801.64 | UB:    6840.97 | Gap:   0.58% | Q: 610610 | Time: 00:11:18 | Speed:  4061.7 nodes/s
+Nodes: 2778145 | LB:    6801.69 | UB:    6840.97 | Gap:   0.58% | Q: 611822 | Time: 00:11:23 | Speed:  4066.6 nodes/s
+Nodes: 2794004 | LB:    6801.72 | UB:    6840.97 | Gap:   0.58% | Q: 612595 | Time: 00:11:28 | Speed:  4060.1 nodes/s
+Nodes: 2817573 | LB:    6801.77 | UB:    6840.97 | Gap:   0.58% | Q: 613797 | Time: 00:11:33 | Speed:  4064.8 nodes/s
+Nodes: 2833494 | LB:    6801.80 | UB:    6840.97 | Gap:   0.58% | Q: 614504 | Time: 00:11:38 | Speed:  4058.5 nodes/s
+Nodes: 2857098 | LB:    6801.84 | UB:    6840.97 | Gap:   0.58% | Q: 615725 | Time: 00:11:43 | Speed:  4063.1 nodes/s
+Nodes: 2872927 | LB:    6801.87 | UB:    6840.97 | Gap:   0.57% | Q: 616643 | Time: 00:11:48 | Speed:  4056.8 nodes/s
+Nodes: 2896702 | LB:    6801.92 | UB:    6840.97 | Gap:   0.57% | Q: 618225 | Time: 00:11:53 | Speed:  4061.7 nodes/s
+Nodes: 2912456 | LB:    6801.95 | UB:    6840.97 | Gap:   0.57% | Q: 618943 | Time: 00:11:58 | Speed:  4055.3 nodes/s
+Nodes: 2935932 | LB:    6801.99 | UB:    6840.97 | Gap:   0.57% | Q: 620109 | Time: 00:12:03 | Speed:  4059.7 nodes/s
+Nodes: 2951886 | LB:    6802.02 | UB:    6840.97 | Gap:   0.57% | Q: 620991 | Time: 00:12:08 | Speed:  4053.7 nodes/s
+Nodes: 2975589 | LB:    6802.07 | UB:    6840.97 | Gap:   0.57% | Q: 622565 | Time: 00:12:13 | Speed:  4058.3 nodes/s
+Nodes: 2991420 | LB:    6802.10 | UB:    6840.97 | Gap:   0.57% | Q: 623751 | Time: 00:12:18 | Speed:  4052.3 nodes/s
+Nodes: 3015040 | LB:    6802.14 | UB:    6840.97 | Gap:   0.57% | Q: 625626 | Time: 00:12:23 | Speed:  4056.8 nodes/s
+Nodes: 3030816 | LB:    6802.17 | UB:    6840.97 | Gap:   0.57% | Q: 626711 | Time: 00:12:28 | Speed:  4050.7 nodes/s
+Nodes: 3054293 | LB:    6802.21 | UB:    6840.97 | Gap:   0.57% | Q: 628311 | Time: 00:12:33 | Speed:  4055.0 nodes/s
+Nodes: 3069969 | LB:    6802.23 | UB:    6840.97 | Gap:   0.57% | Q: 629407 | Time: 00:12:38 | Speed:  4048.9 nodes/s
+Nodes: 3093306 | LB:    6802.27 | UB:    6840.97 | Gap:   0.57% | Q: 631202 | Time: 00:12:43 | Speed:  4052.9 nodes/s
+Nodes: 3108917 | LB:    6802.30 | UB:    6840.97 | Gap:   0.57% | Q: 632322 | Time: 00:12:48 | Speed:  4046.8 nodes/s
+Nodes: 3132471 | LB:    6802.34 | UB:    6840.97 | Gap:   0.57% | Q: 634310 | Time: 00:12:53 | Speed:  4051.0 nodes/s
+Nodes: 3148202 | LB:    6802.37 | UB:    6840.97 | Gap:   0.57% | Q: 635600 | Time: 00:12:58 | Speed:  4045.1 nodes/s
+Nodes: 3171695 | LB:    6802.41 | UB:    6840.97 | Gap:   0.57% | Q: 637622 | Time: 00:13:03 | Speed:  4049.3 nodes/s
+Nodes: 3187325 | LB:    6802.43 | UB:    6840.97 | Gap:   0.57% | Q: 638795 | Time: 00:13:08 | Speed:  4043.4 nodes/s
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+Nodes: 3030816 | LB:    6802.17 | UB:    6840.97 | Gap:   0.57% | Q: 626711 | Time: 00:12:28 | Speed:  4050.7 nodes/s
+Nodes: 3054293 | LB:    6802.21 | UB:    6840.97 | Gap:   0.57% | Q: 628311 | Time: 00:12:33 | Speed:  4055.0 nodes/s
+Nodes: 3069969 | LB:    6802.23 | UB:    6840.97 | Gap:   0.57% | Q: 629407 | Time: 00:12:38 | Speed:  4048.9 nodes/s
+Nodes: 3093306 | LB:    6802.27 | UB:    6840.97 | Gap:   0.57% | Q: 631202 | Time: 00:12:43 | Speed:  4052.9 nodes/s
+Nodes: 3108917 | LB:    6802.30 | UB:    6840.97 | Gap:   0.57% | Q: 632322 | Time: 00:12:48 | Speed:  4046.8 nodes/s
+Nodes: 3132471 | LB:    6802.34 | UB:    6840.97 | Gap:   0.57% | Q: 634310 | Time: 00:12:53 | Speed:  4051.0 nodes/s
+Nodes: 3148202 | LB:    6802.37 | UB:    6840.97 | Gap:   0.57% | Q: 635600 | Time: 00:12:58 | Speed:  4045.1 nodes/s
+Nodes: 3171695 | LB:    6802.41 | UB:    6840.97 | Gap:   0.57% | Q: 637622 | Time: 00:13:03 | Speed:  4049.3 nodes/s
+Nodes: 3187325 | LB:    6802.43 | UB:    6840.97 | Gap:   0.57% | Q: 638795 | Time: 00:13:08 | Speed:  4043.4 nodes/s
+Nodes: 3210843 | LB:    6802.47 | UB:    6840.97 | Gap:   0.57% | Q: 640817 | Time: 00:13:13 | Speed:  4047.5 nodes/s
+Nodes: 3226683 | LB:    6802.50 | UB:    6840.97 | Gap:   0.57% | Q: 642320 | Time: 00:13:18 | Speed:  4041.9 nodes/s
+Nodes: 3249923 | LB:    6802.54 | UB:    6840.97 | Gap:   0.56% | Q: 643964 | Time: 00:13:23 | Speed:  4045.6 nodes/s
+Nodes: 3265778 | LB:    6802.57 | UB:    6840.97 | Gap:   0.56% | Q: 645026 | Time: 00:13:28 | Speed:  4040.2 nodes/s
+Nodes: 3288970 | LB:    6802.61 | UB:    6840.97 | Gap:   0.56% | Q: 646702 | Time: 00:13:33 | Speed:  4043.9 nodes/s
+Nodes: 3304879 | LB:    6802.63 | UB:    6840.97 | Gap:   0.56% | Q: 648402 | Time: 00:13:38 | Speed:  4038.6 nodes/s
+Nodes: 3327815 | LB:    6802.67 | UB:    6840.97 | Gap:   0.56% | Q: 650305 | Time: 00:13:43 | Speed:  4041.9 nodes/s
+Nodes: 3343587 | LB:    6802.70 | UB:    6840.97 | Gap:   0.56% | Q: 651441 | Time: 00:13:48 | Speed:  4036.6 nodes/s
+Nodes: 3366346 | LB:    6802.74 | UB:    6840.97 | Gap:   0.56% | Q: 653101 | Time: 00:13:53 | Speed:  4039.6 nodes/s
+Nodes: 3382203 | LB:    6802.77 | UB:    6840.97 | Gap:   0.56% | Q: 654450 | Time: 00:13:58 | Speed:  4034.4 nodes/s
+Nodes: 3404795 | LB:    6802.81 | UB:    6840.97 | Gap:   0.56% | Q: 656241 | Time: 00:14:03 | Speed:  4037.3 nodes/s
+Nodes: 3420905 | LB:    6802.83 | UB:    6840.97 | Gap:   0.56% | Q: 657631 | Time: 00:14:08 | Speed:  4032.4 nodes/s
+Nodes: 3443744 | LB:    6802.87 | UB:    6840.97 | Gap:   0.56% | Q: 659618 | Time: 00:14:13 | Speed:  4035.6 nodes/s
+Nodes: 3460041 | LB:    6802.90 | UB:    6840.97 | Gap:   0.56% | Q: 661198 | Time: 00:14:18 | Speed:  4031.0 nodes/s
+Nodes: 3483087 | LB:    6802.93 | UB:    6840.97 | Gap:   0.56% | Q: 663395 | Time: 00:14:23 | Speed:  4034.3 nodes/s
+Nodes: 3499128 | LB:    6802.96 | UB:    6840.97 | Gap:   0.56% | Q: 664589 | Time: 00:14:28 | Speed:  4029.6 nodes/s
+Nodes: 3521325 | LB:    6803.00 | UB:    6840.97 | Gap:   0.56% | Q: 665880 | Time: 00:14:33 | Speed:  4031.9 nodes/s
+Nodes: 3537583 | LB:    6803.03 | UB:    6840.97 | Gap:   0.56% | Q: 667475 | Time: 00:14:38 | Speed:  4027.4 nodes/s
+Nodes: 3560287 | LB:    6803.07 | UB:    6840.97 | Gap:   0.56% | Q: 669073 | Time: 00:14:43 | Speed:  4030.3 nodes/s
+Nodes: 3576529 | LB:    6803.09 | UB:    6840.97 | Gap:   0.56% | Q: 670375 | Time: 00:14:48 | Speed:  4025.9 nodes/s
+Nodes: 3598573 | LB:    6803.12 | UB:    6840.97 | Gap:   0.56% | Q: 671756 | Time: 00:14:53 | Speed:  4028.0 nodes/s
+Nodes: 3615348 | LB:    6803.15 | UB:    6840.97 | Gap:   0.56% | Q: 673152 | Time: 00:14:58 | Speed:  4024.2 nodes/s
+Nodes: 3637247 | LB:    6803.17 | UB:    6840.97 | Gap:   0.56% | Q: 674479 | Time: 00:15:03 | Speed:  4026.2 nodes/s
+Nodes: 3654324 | LB:    6803.20 | UB:    6840.97 | Gap:   0.56% | Q: 676202 | Time: 00:15:08 | Speed:  4022.8 nodes/s
+Nodes: 3676022 | LB:    6803.23 | UB:    6840.97 | Gap:   0.55% | Q: 677946 | Time: 00:15:13 | Speed:  4024.5 nodes/s
+Nodes: 3693108 | LB:    6803.26 | UB:    6840.97 | Gap:   0.55% | Q: 679399 | Time: 00:15:18 | Speed:  4021.2 nodes/s
+Nodes: 3714373 | LB:    6803.29 | UB:    6840.97 | Gap:   0.55% | Q: 680648 | Time: 00:15:23 | Speed:  4022.4 nodes/s
+Nodes: 3731805 | LB:    6803.32 | UB:    6840.97 | Gap:   0.55% | Q: 681876 | Time: 00:15:28 | Speed:  4019.5 nodes/s
+Nodes: 3752815 | LB:    6803.35 | UB:    6840.97 | Gap:   0.55% | Q: 682986 | Time: 00:15:33 | Speed:  4020.5 nodes/s
+Nodes: 3770173 | LB:    6803.38 | UB:    6840.97 | Gap:   0.55% | Q: 684023 | Time: 00:15:38 | Speed:  4017.5 nodes/s
+Nodes: 3790796 | LB:    6803.41 | UB:    6840.97 | Gap:   0.55% | Q: 685124 | Time: 00:15:43 | Speed:  4018.1 nodes/s
+Nodes: 3808564 | LB:    6803.44 | UB:    6840.97 | Gap:   0.55% | Q: 686426 | Time: 00:15:48 | Speed:  4015.6 nodes/s
+Nodes: 3829270 | LB:    6803.47 | UB:    6840.97 | Gap:   0.55% | Q: 687597 | Time: 00:15:53 | Speed:  4016.2 nodes/s
+Nodes: 3847319 | LB:    6803.50 | UB:    6840.97 | Gap:   0.55% | Q: 689170 | Time: 00:15:58 | Speed:  4014.1 nodes/s
+Nodes: 3867859 | LB:    6803.52 | UB:    6840.97 | Gap:   0.55% | Q: 690399 | Time: 00:16:03 | Speed:  4014.6 nodes/s
+Nodes: 3886247 | LB:    6803.56 | UB:    6840.97 | Gap:   0.55% | Q: 692060 | Time: 00:16:08 | Speed:  4012.8 nodes/s
+Nodes: 3906705 | LB:    6803.58 | UB:    6840.97 | Gap:   0.55% | Q: 693128 | Time: 00:16:13 | Speed:  4013.2 nodes/s
+Nodes: 3924937 | LB:    6803.62 | UB:    6840.97 | Gap:   0.55% | Q: 694504 | Time: 00:16:18 | Speed:  4011.3 nodes/s
+Nodes: 3945272 | LB:    6803.64 | UB:    6840.97 | Gap:   0.55% | Q: 695671 | Time: 00:16:23 | Speed:  4011.6 nodes/s
+Nodes: 3963617 | LB:    6803.68 | UB:    6840.97 | Gap:   0.55% | Q: 697178 | Time: 00:16:28 | Speed:  4009.8 nodes/s
+Nodes: 3983674 | LB:    6803.70 | UB:    6840.97 | Gap:   0.55% | Q: 698128 | Time: 00:16:33 | Speed:  4009.8 nodes/s
+Nodes: 4002387 | LB:    6803.73 | UB:    6840.97 | Gap:   0.55% | Q: 699499 | Time: 00:16:38 | Speed:  4008.3 nodes/s
+Nodes: 4022224 | LB:    6803.76 | UB:    6840.97 | Gap:   0.55% | Q: 700532 | Time: 00:16:43 | Speed:  4008.1 nodes/s
+Nodes: 4041041 | LB:    6803.79 | UB:    6840.97 | Gap:   0.55% | Q: 702200 | Time: 00:16:48 | Speed:  4006.9 nodes/s
+Nodes: 4060747 | LB:    6803.81 | UB:    6840.97 | Gap:   0.55% | Q: 703069 | Time: 00:16:53 | Speed:  4006.5 nodes/s
+Nodes: 4079473 | LB:    6803.85 | UB:    6840.97 | Gap:   0.55% | Q: 704104 | Time: 00:16:58 | Speed:  4005.2 nodes/s
+Nodes: 4098775 | LB:    6803.87 | UB:    6840.97 | Gap:   0.55% | Q: 705035 | Time: 00:17:03 | Speed:  4004.5 nodes/s
+Nodes: 4117882 | LB:    6803.90 | UB:    6840.97 | Gap:   0.54% | Q: 706446 | Time: 00:17:08 | Speed:  4003.6 nodes/s
+Nodes: 4137275 | LB:    6803.92 | UB:    6840.97 | Gap:   0.54% | Q: 707356 | Time: 00:17:13 | Speed:  4003.0 nodes/s
+Nodes: 4156572 | LB:    6803.95 | UB:    6840.97 | Gap:   0.54% | Q: 708595 | Time: 00:17:18 | Speed:  4002.3 nodes/s
+Nodes: 4175259 | LB:    6803.98 | UB:    6840.97 | Gap:   0.54% | Q: 709418 | Time: 00:17:23 | Speed:  4001.0 nodes/s
+Nodes: 4195119 | LB:    6804.01 | UB:    6840.97 | Gap:   0.54% | Q: 710881 | Time: 00:17:28 | Speed:  4000.8 nodes/s
+Nodes: 4212977 | LB:    6804.03 | UB:    6840.97 | Gap:   0.54% | Q: 711408 | Time: 00:17:33 | Speed:  3998.8 nodes/s
+Nodes: 4233413 | LB:    6804.06 | UB:    6840.97 | Gap:   0.54% | Q: 712622 | Time: 00:17:38 | Speed:  3999.2 nodes/s
+Nodes: 4250922 | LB:    6804.08 | UB:    6840.97 | Gap:   0.54% | Q: 713369 | Time: 00:17:43 | Speed:  3996.8 nodes/s
+Nodes: 4271715 | LB:    6804.11 | UB:    6840.97 | Gap:   0.54% | Q: 714460 | Time: 00:17:48 | Speed:  3997.5 nodes/s
+Nodes: 4289155 | LB:    6804.14 | UB:    6840.97 | Gap:   0.54% | Q: 715100 | Time: 00:17:53 | Speed:  3995.1 nodes/s
+Nodes: 4309910 | LB:    6804.17 | UB:    6840.97 | Gap:   0.54% | Q: 715966 | Time: 00:17:58 | Speed:  3995.8 nodes/s
+Nodes: 4327489 | LB:    6804.19 | UB:    6840.97 | Gap:   0.54% | Q: 716946 | Time: 00:18:03 | Speed:  3993.6 nodes/s
+Nodes: 4348441 | LB:    6804.22 | UB:    6840.97 | Gap:   0.54% | Q: 718211 | Time: 00:18:08 | Speed:  3994.5 nodes/s
+Nodes: 4365770 | LB:    6804.24 | UB:    6840.97 | Gap:   0.54% | Q: 719046 | Time: 00:18:13 | Speed:  3992.0 nodes/s
+Nodes: 4386854 | LB:    6804.27 | UB:    6840.97 | Gap:   0.54% | Q: 720178 | Time: 00:18:18 | Speed:  3993.0 nodes/s
+Nodes: 4403818 | LB:    6804.29 | UB:    6840.97 | Gap:   0.54% | Q: 720833 | Time: 00:18:23 | Speed:  3990.3 nodes/s
+Nodes: 4425413 | LB:    6804.32 | UB:    6840.97 | Gap:   0.54% | Q: 722156 | Time: 00:18:28 | Speed:  3991.7 nodes/s
+Nodes: 4442345 | LB:    6804.35 | UB:    6840.97 | Gap:   0.54% | Q: 722901 | Time: 00:18:33 | Speed:  3989.0 nodes/s
+Nodes: 4464055 | LB:    6804.38 | UB:    6840.97 | Gap:   0.54% | Q: 724314 | Time: 00:18:38 | Speed:  3990.6 nodes/s
+Nodes: 4480379 | LB:    6804.40 | UB:    6840.97 | Gap:   0.54% | Q: 724506 | Time: 00:18:43 | Speed:  3987.3 nodes/s
+Nodes: 4501974 | LB:    6804.43 | UB:    6840.97 | Gap:   0.54% | Q: 725295 | Time: 00:18:48 | Speed:  3988.8 nodes/s
+Nodes: 4518541 | LB:    6804.45 | UB:    6840.97 | Gap:   0.54% | Q: 726112 | Time: 00:18:53 | Speed:  3985.7 nodes/s
+Nodes: 4540172 | LB:    6804.48 | UB:    6840.97 | Gap:   0.54% | Q: 726888 | Time: 00:18:58 | Speed:  3987.2 nodes/s
+Nodes: 4556245 | LB:    6804.50 | UB:    6840.97 | Gap:   0.54% | Q: 727322 | Time: 00:19:03 | Speed:  3983.8 nodes/s
+Nodes: 4578319 | LB:    6804.53 | UB:    6840.97 | Gap:   0.54% | Q: 728289 | Time: 00:19:08 | Speed:  3985.7 nodes/s
+Nodes: 4594425 | LB:    6804.55 | UB:    6840.97 | Gap:   0.54% | Q: 729072 | Time: 00:19:13 | Speed:  3982.3 nodes/s
+Nodes: 4616827 | LB:    6804.58 | UB:    6840.97 | Gap:   0.53% | Q: 730187 | Time: 00:19:18 | Speed:  3984.5 nodes/s
+Nodes: 4632955 | LB:    6804.60 | UB:    6840.97 | Gap:   0.53% | Q: 730931 | Time: 00:19:23 | Speed:  3981.2 nodes/s
+Nodes: 4655498 | LB:    6804.63 | UB:    6840.97 | Gap:   0.53% | Q: 732187 | Time: 00:19:28 | Speed:  3983.4 nodes/s
+Nodes: 4671636 | LB:    6804.65 | UB:    6840.97 | Gap:   0.53% | Q: 733014 | Time: 00:19:33 | Speed:  3980.2 nodes/s
+Nodes: 4694143 | LB:    6804.68 | UB:    6840.97 | Gap:   0.53% | Q: 733998 | Time: 00:19:38 | Speed:  3982.4 nodes/s
+Nodes: 4709906 | LB:    6804.70 | UB:    6840.97 | Gap:   0.53% | Q: 734410 | Time: 00:19:43 | Speed:  3978.9 nodes/s
+Nodes: 4732337 | LB:    6804.72 | UB:    6840.97 | Gap:   0.53% | Q: 735150 | Time: 00:19:48 | Speed:  3981.0 nodes/s
+Nodes: 4748167 | LB:    6804.74 | UB:    6840.97 | Gap:   0.53% | Q: 735705 | Time: 00:19:53 | Speed:  3977.5 nodes/s
+Nodes: 4770376 | LB:    6804.77 | UB:    6840.97 | Gap:   0.53% | Q: 736367 | Time: 00:19:58 | Speed:  3979.4 nodes/s
+Nodes: 4786404 | LB:    6804.79 | UB:    6840.97 | Gap:   0.53% | Q: 737482 | Time: 00:20:03 | Speed:  3976.2 nodes/s
+Nodes: 4808886 | LB:    6804.82 | UB:    6840.97 | Gap:   0.53% | Q: 738157 | Time: 00:20:08 | Speed:  3978.3 nodes/s
+Nodes: 4824590 | LB:    6804.84 | UB:    6840.97 | Gap:   0.53% | Q: 738445 | Time: 00:20:13 | Speed:  3974.9 nodes/s
+Nodes: 4847051 | LB:    6804.87 | UB:    6840.97 | Gap:   0.53% | Q: 739464 | Time: 00:20:18 | Speed:  3977.0 nodes/s
+Nodes: 4863052 | LB:    6804.89 | UB:    6840.97 | Gap:   0.53% | Q: 740163 | Time: 00:20:23 | Speed:  3973.8 nodes/s
+Nodes: 4885049 | LB:    6804.92 | UB:    6840.97 | Gap:   0.53% | Q: 740256 | Time: 00:20:28 | Speed:  3975.5 nodes/s
+Nodes: 4900724 | LB:    6804.94 | UB:    6840.97 | Gap:   0.53% | Q: 741070 | Time: 00:20:33 | Speed:  3972.1 nodes/s
+Nodes: 4923121 | LB:    6804.97 | UB:    6840.97 | Gap:   0.53% | Q: 741524 | Time: 00:20:38 | Speed:  3974.1 nodes/s
+Nodes: 4938818 | LB:    6804.98 | UB:    6840.97 | Gap:   0.53% | Q: 742145 | Time: 00:20:43 | Speed:  3970.7 nodes/s
+Nodes: 4961250 | LB:    6805.01 | UB:    6840.97 | Gap:   0.53% | Q: 742790 | Time: 00:20:48 | Speed:  3972.7 nodes/s
+Nodes: 4977014 | LB:    6805.03 | UB:    6840.97 | Gap:   0.53% | Q: 743200 | Time: 00:20:53 | Speed:  3969.4 nodes/s
+Nodes: 4999015 | LB:    6805.05 | UB:    6840.97 | Gap:   0.53% | Q: 743606 | Time: 00:20:58 | Speed:  3971.2 nodes/s
+Nodes: 5014854 | LB:    6805.08 | UB:    6840.97 | Gap:   0.53% | Q: 743729 | Time: 00:21:03 | Speed:  3967.9 nodes/s
+Nodes: 5037059 | LB:    6805.10 | UB:    6840.97 | Gap:   0.53% | Q: 744536 | Time: 00:21:08 | Speed:  3969.8 nodes/s
+Nodes: 5053075 | LB:    6805.12 | UB:    6840.97 | Gap:   0.53% | Q: 745332 | Time: 00:21:13 | Speed:  3966.8 nodes/s
+Nodes: 5075119 | LB:    6805.14 | UB:    6840.97 | Gap:   0.53% | Q: 746091 | Time: 00:21:18 | Speed:  3968.5 nodes/s
+Nodes: 5091363 | LB:    6805.17 | UB:    6840.97 | Gap:   0.53% | Q: 746547 | Time: 00:21:23 | Speed:  3965.7 nodes/s
+Nodes: 5113143 | LB:    6805.19 | UB:    6840.97 | Gap:   0.53% | Q: 747088 | Time: 00:21:28 | Speed:  3967.1 nodes/s
+Nodes: 5129551 | LB:    6805.21 | UB:    6840.97 | Gap:   0.53% | Q: 747743 | Time: 00:21:33 | Speed:  3964.5 nodes/s
+Nodes: 5151320 | LB:    6805.23 | UB:    6840.97 | Gap:   0.53% | Q: 748108 | Time: 00:21:38 | Speed:  3965.9 nodes/s
+Nodes: 5168268 | LB:    6805.25 | UB:    6840.97 | Gap:   0.52% | Q: 749363 | Time: 00:21:43 | Speed:  3963.7 nodes/s
+Nodes: 5190001 | LB:    6805.27 | UB:    6840.97 | Gap:   0.52% | Q: 749982 | Time: 00:21:48 | Speed:  3965.2 nodes/s
+Nodes: 5206546 | LB:    6805.30 | UB:    6840.97 | Gap:   0.52% | Q: 750364 | Time: 00:21:53 | Speed:  3962.7 nodes/s
+Nodes: 5228146 | LB:    6805.32 | UB:    6840.97 | Gap:   0.52% | Q: 750769 | Time: 00:21:58 | Speed:  3964.0 nodes/s
+Nodes: 5244774 | LB:    6805.34 | UB:    6840.97 | Gap:   0.52% | Q: 751523 | Time: 00:22:03 | Speed:  3961.6 nodes/s
+Nodes: 5266374 | LB:    6805.36 | UB:    6840.97 | Gap:   0.52% | Q: 751803 | Time: 00:22:08 | Speed:  3962.9 nodes/s
+Nodes: 5282984 | LB:    6805.38 | UB:    6840.97 | Gap:   0.52% | Q: 752793 | Time: 00:22:13 | Speed:  3960.5 nodes/s
+Nodes: 5304290 | LB:    6805.40 | UB:    6840.97 | Gap:   0.52% | Q: 752685 | Time: 00:22:18 | Speed:  3961.6 nodes/s
+Nodes: 5320975 | LB:    6805.42 | UB:    6840.97 | Gap:   0.52% | Q: 753042 | Time: 00:22:23 | Speed:  3959.2 nodes/s
+Nodes: 5342737 | LB:    6805.44 | UB:    6840.97 | Gap:   0.52% | Q: 753642 | Time: 00:22:28 | Speed:  3960.7 nodes/s
+Nodes: 5359488 | LB:    6805.46 | UB:    6840.97 | Gap:   0.52% | Q: 754436 | Time: 00:22:33 | Speed:  3958.4 nodes/s
+Nodes: 5380891 | LB:    6805.48 | UB:    6840.97 | Gap:   0.52% | Q: 755211 | Time: 00:22:38 | Speed:  3959.6 nodes/s
+Nodes: 5397976 | LB:    6805.50 | UB:    6840.97 | Gap:   0.52% | Q: 755526 | Time: 00:22:43 | Speed:  3957.6 nodes/s
+Nodes: 5419201 | LB:    6805.52 | UB:    6840.97 | Gap:   0.52% | Q: 755753 | Time: 00:22:48 | Speed:  3958.6 nodes/s
+Nodes: 5436298 | LB:    6805.54 | UB:    6840.97 | Gap:   0.52% | Q: 756444 | Time: 00:22:53 | Speed:  3956.6 nodes/s
+Nodes: 5457044 | LB:    6805.56 | UB:    6840.97 | Gap:   0.52% | Q: 756126 | Time: 00:22:58 | Speed:  3957.3 nodes/s
+Nodes: 5474093 | LB:    6805.58 | UB:    6840.97 | Gap:   0.52% | Q: 756549 | Time: 00:23:03 | Speed:  3955.3 nodes/s
+Nodes: 5495114 | LB:    6805.60 | UB:    6840.97 | Gap:   0.52% | Q: 756658 | Time: 00:23:09 | Speed:  3956.2 nodes/s
+Nodes: 5512285 | LB:    6805.62 | UB:    6840.97 | Gap:   0.52% | Q: 756895 | Time: 00:23:14 | Speed:  3954.2 nodes/s
+Nodes: 5533482 | LB:    6805.64 | UB:    6840.97 | Gap:   0.52% | Q: 757267 | Time: 00:23:19 | Speed:  3955.2 nodes/s
+Nodes: 5550508 | LB:    6805.66 | UB:    6840.97 | Gap:   0.52% | Q: 757811 | Time: 00:23:24 | Speed:  3953.2 nodes/s
+Nodes: 5571331 | LB:    6805.68 | UB:    6840.97 | Gap:   0.52% | Q: 757925 | Time: 00:23:29 | Speed:  3953.9 nodes/s
+Nodes: 5588829 | LB:    6805.70 | UB:    6840.97 | Gap:   0.52% | Q: 758477 | Time: 00:23:34 | Speed:  3952.3 nodes/s
+Nodes: 5609649 | LB:    6805.72 | UB:    6840.97 | Gap:   0.52% | Q: 758845 | Time: 00:23:39 | Speed:  3953.0 nodes/s
+Nodes: 5627272 | LB:    6805.74 | UB:    6840.97 | Gap:   0.52% | Q: 759523 | Time: 00:23:44 | Speed:  3951.5 nodes/s
+Nodes: 5647987 | LB:    6805.76 | UB:    6840.97 | Gap:   0.52% | Q: 759515 | Time: 00:23:49 | Speed:  3952.2 nodes/s
+Nodes: 5665555 | LB:    6805.78 | UB:    6840.97 | Gap:   0.52% | Q: 759874 | Time: 00:23:54 | Speed:  3950.6 nodes/s
+Nodes: 5685917 | LB:    6805.80 | UB:    6840.97 | Gap:   0.52% | Q: 759804 | Time: 00:23:59 | Speed:  3951.0 nodes/s
+Nodes: 5703380 | LB:    6805.82 | UB:    6840.97 | Gap:   0.52% | Q: 759814 | Time: 00:24:04 | Speed:  3949.4 nodes/s
+Nodes: 5723623 | LB:    6805.83 | UB:    6840.97 | Gap:   0.52% | Q: 759749 | Time: 00:24:09 | Speed:  3949.7 nodes/s
+Nodes: 5741303 | LB:    6805.86 | UB:    6840.97 | Gap:   0.52% | Q: 759887 | Time: 00:24:14 | Speed:  3948.3 nodes/s
+Nodes: 5761617 | LB:    6805.87 | UB:    6840.97 | Gap:   0.52% | Q: 759909 | Time: 00:24:19 | Speed:  3948.7 nodes/s
+Nodes: 5779465 | LB:    6805.90 | UB:    6840.97 | Gap:   0.52% | Q: 760491 | Time: 00:24:24 | Speed:  3947.4 nodes/s
+Nodes: 5799909 | LB:    6805.91 | UB:    6840.97 | Gap:   0.52% | Q: 760338 | Time: 00:24:29 | Speed:  3947.9 nodes/s
+Nodes: 5817681 | LB:    6805.93 | UB:    6840.97 | Gap:   0.51% | Q: 760588 | Time: 00:24:34 | Speed:  3946.5 nodes/s
+Nodes: 5838177 | LB:    6805.95 | UB:    6840.97 | Gap:   0.51% | Q: 760428 | Time: 00:24:39 | Speed:  3947.0 nodes/s
+Nodes: 5855830 | LB:    6805.97 | UB:    6840.97 | Gap:   0.51% | Q: 760330 | Time: 00:24:44 | Speed:  3945.6 nodes/s
+Nodes: 5875857 | LB:    6805.99 | UB:    6840.97 | Gap:   0.51% | Q: 760000 | Time: 00:24:49 | Speed:  3945.8 nodes/s
+Nodes: 5893592 | LB:    6806.01 | UB:    6840.97 | Gap:   0.51% | Q: 760156 | Time: 00:24:54 | Speed:  3944.4 nodes/s
+Nodes: 5914053 | LB:    6806.03 | UB:    6840.97 | Gap:   0.51% | Q: 760163 | Time: 00:24:59 | Speed:  3944.9 nodes/s
+Nodes: 5931379 | LB:    6806.04 | UB:    6840.97 | Gap:   0.51% | Q: 760311 | Time: 00:25:04 | Speed:  3943.3 nodes/s
+Nodes: 5952344 | LB:    6806.06 | UB:    6840.97 | Gap:   0.51% | Q: 760703 | Time: 00:25:09 | Speed:  3944.1 nodes/s
+Nodes: 5969633 | LB:    6806.08 | UB:    6840.97 | Gap:   0.51% | Q: 760420 | Time: 00:25:14 | Speed:  3942.5 nodes/s
+Nodes: 5990623 | LB:    6806.10 | UB:    6840.97 | Gap:   0.51% | Q: 761176 | Time: 00:25:19 | Speed:  3943.3 nodes/s
+Nodes: 6007911 | LB:    6806.12 | UB:    6840.97 | Gap:   0.51% | Q: 760925 | Time: 00:25:24 | Speed:  3941.7 nodes/s
+Nodes: 6028910 | LB:    6806.14 | UB:    6840.97 | Gap:   0.51% | Q: 761204 | Time: 00:25:29 | Speed:  3942.6 nodes/s
+Nodes: 6045941 | LB:    6806.15 | UB:    6840.97 | Gap:   0.51% | Q: 760745 | Time: 00:25:34 | Speed:  3940.8 nodes/s
+Nodes: 6066641 | LB:    6806.17 | UB:    6840.97 | Gap:   0.51% | Q: 760786 | Time: 00:25:39 | Speed:  3941.4 nodes/s
+Nodes: 6083590 | LB:    6806.19 | UB:    6840.97 | Gap:   0.51% | Q: 760334 | Time: 00:25:44 | Speed:  3939.6 nodes/s
+Nodes: 6104389 | LB:    6806.21 | UB:    6840.97 | Gap:   0.51% | Q: 760257 | Time: 00:25:49 | Speed:  3940.3 nodes/s
+Nodes: 6121723 | LB:    6806.22 | UB:    6840.97 | Gap:   0.51% | Q: 760312 | Time: 00:25:54 | Speed:  3938.8 nodes/s
+Nodes: 6142589 | LB:    6806.24 | UB:    6840.97 | Gap:   0.51% | Q: 760749 | Time: 00:25:59 | Speed:  3939.5 nodes/s
+Nodes: 6159656 | LB:    6806.26 | UB:    6840.97 | Gap:   0.51% | Q: 760017 | Time: 00:26:04 | Speed:  3937.8 nodes/s
+Nodes: 6180204 | LB:    6806.28 | UB:    6840.97 | Gap:   0.51% | Q: 759925 | Time: 00:26:09 | Speed:  3938.4 nodes/s
+Nodes: 6197598 | LB:    6806.29 | UB:    6840.97 | Gap:   0.51% | Q: 759835 | Time: 00:26:14 | Speed:  3936.9 nodes/s
+Nodes: 6218263 | LB:    6806.31 | UB:    6840.97 | Gap:   0.51% | Q: 759886 | Time: 00:26:19 | Speed:  3937.5 nodes/s
+Nodes: 6235666 | LB:    6806.33 | UB:    6840.97 | Gap:   0.51% | Q: 759559 | Time: 00:26:24 | Speed:  3936.0 nodes/s
+Nodes: 6256536 | LB:    6806.35 | UB:    6840.97 | Gap:   0.51% | Q: 760033 | Time: 00:26:29 | Speed:  3936.8 nodes/s
+Nodes: 6273880 | LB:    6806.36 | UB:    6840.97 | Gap:   0.51% | Q: 759468 | Time: 00:26:34 | Speed:  3935.2 nodes/s
+Nodes: 6294345 | LB:    6806.38 | UB:    6840.97 | Gap:   0.51% | Q: 759435 | Time: 00:26:39 | Speed:  3935.7 nodes/s
+Nodes: 6312071 | LB:    6806.40 | UB:    6840.97 | Gap:   0.51% | Q: 759757 | Time: 00:26:44 | Speed:  3934.5 nodes/s
+Nodes: 6332942 | LB:    6806.42 | UB:    6840.97 | Gap:   0.51% | Q: 759717 | Time: 00:26:49 | Speed:  3935.1 nodes/s
+Nodes: 6350287 | LB:    6806.43 | UB:    6840.97 | Gap:   0.51% | Q: 759316 | Time: 00:26:54 | Speed:  3933.7 nodes/s
+Nodes: 6370699 | LB:    6806.45 | UB:    6840.97 | Gap:   0.51% | Q: 758964 | Time: 00:26:59 | Speed:  3934.1 nodes/s
+Nodes: 6388042 | LB:    6806.47 | UB:    6840.97 | Gap:   0.51% | Q: 758758 | Time: 00:27:04 | Speed:  3932.7 nodes/s
+Nodes: 6408476 | LB:    6806.49 | UB:    6840.97 | Gap:   0.51% | Q: 758326 | Time: 00:27:09 | Speed:  3933.1 nodes/s
+Nodes: 6425922 | LB:    6806.50 | UB:    6840.97 | Gap:   0.51% | Q: 758139 | Time: 00:27:14 | Speed:  3931.8 nodes/s
+Nodes: 6446480 | LB:    6806.52 | UB:    6840.97 | Gap:   0.51% | Q: 758139 | Time: 00:27:19 | Speed:  3932.3 nodes/s
+Nodes: 6464150 | LB:    6806.53 | UB:    6840.97 | Gap:   0.51% | Q: 757633 | Time: 00:27:24 | Speed:  3931.1 nodes/s
+Nodes: 6484353 | LB:    6806.55 | UB:    6840.97 | Gap:   0.51% | Q: 757585 | Time: 00:27:29 | Speed:  3931.4 nodes/s
+Nodes: 6502026 | LB:    6806.57 | UB:    6840.97 | Gap:   0.51% | Q: 756946 | Time: 00:27:34 | Speed:  3930.2 nodes/s
+Nodes: 6521989 | LB:    6806.58 | UB:    6840.97 | Gap:   0.51% | Q: 756668 | Time: 00:27:39 | Speed:  3930.4 nodes/s
+Nodes: 6539990 | LB:    6806.60 | UB:    6840.97 | Gap:   0.50% | Q: 756431 | Time: 00:27:44 | Speed:  3929.4 nodes/s
+Nodes: 6559823 | LB:    6806.62 | UB:    6840.97 | Gap:   0.50% | Q: 756168 | Time: 00:27:49 | Speed:  3929.5 nodes/s
+Nodes: 6577661 | LB:    6806.63 | UB:    6840.97 | Gap:   0.50% | Q: 755007 | Time: 00:27:54 | Speed:  3928.4 nodes/s
+Nodes: 6597103 | LB:    6806.65 | UB:    6840.97 | Gap:   0.50% | Q: 754613 | Time: 00:27:59 | Speed:  3928.3 nodes/s
+Nodes: 6614650 | LB:    6806.66 | UB:    6840.97 | Gap:   0.50% | Q: 753781 | Time: 00:28:04 | Speed:  3927.0 nodes/s
+Nodes: 6634680 | LB:    6806.68 | UB:    6840.97 | Gap:   0.50% | Q: 753495 | Time: 00:28:09 | Speed:  3927.2 nodes/s
+Nodes: 6652442 | LB:    6806.69 | UB:    6840.97 | Gap:   0.50% | Q: 753004 | Time: 00:28:14 | Speed:  3926.1 nodes/s
+Nodes: 6672494 | LB:    6806.71 | UB:    6840.97 | Gap:   0.50% | Q: 752622 | Time: 00:28:19 | Speed:  3926.3 nodes/s
+Nodes: 6689918 | LB:    6806.72 | UB:    6840.97 | Gap:   0.50% | Q: 751444 | Time: 00:28:24 | Speed:  3925.0 nodes/s
+Nodes: 6709756 | LB:    6806.75 | UB:    6840.97 | Gap:   0.50% | Q: 751396 | Time: 00:28:29 | Speed:  3925.1 nodes/s
+Nodes: 6727684 | LB:    6806.76 | UB:    6840.97 | Gap:   0.50% | Q: 750277 | Time: 00:28:34 | Speed:  3924.1 nodes/s
+Nodes: 6746951 | LB:    6806.77 | UB:    6840.97 | Gap:   0.50% | Q: 750200 | Time: 00:28:39 | Speed:  3923.9 nodes/s
+Nodes: 6765524 | LB:    6806.79 | UB:    6840.97 | Gap:   0.50% | Q: 749418 | Time: 00:28:44 | Speed:  3923.3 nodes/s
+Nodes: 6784244 | LB:    6806.80 | UB:    6840.97 | Gap:   0.50% | Q: 748786 | Time: 00:28:49 | Speed:  3922.8 nodes/s
+Nodes: 6802764 | LB:    6806.82 | UB:    6840.97 | Gap:   0.50% | Q: 747713 | Time: 00:28:54 | Speed:  3922.1 nodes/s
+Nodes: 6821610 | LB:    6806.83 | UB:    6840.97 | Gap:   0.50% | Q: 747848 | Time: 00:28:59 | Speed:  3921.7 nodes/s
+Nodes: 6840627 | LB:    6806.85 | UB:    6840.97 | Gap:   0.50% | Q: 746529 | Time: 00:29:04 | Speed:  3921.3 nodes/s
+Nodes: 6859237 | LB:    6806.87 | UB:    6840.97 | Gap:   0.50% | Q: 746125 | Time: 00:29:09 | Speed:  3920.7 nodes/s
+Nodes: 6878504 | LB:    6806.89 | UB:    6840.97 | Gap:   0.50% | Q: 745189 | Time: 00:29:14 | Speed:  3920.5 nodes/s
+Nodes: 6896835 | LB:    6806.90 | UB:    6840.97 | Gap:   0.50% | Q: 744902 | Time: 00:29:19 | Speed:  3919.7 nodes/s
+Nodes: 6915961 | LB:    6806.92 | UB:    6840.97 | Gap:   0.50% | Q: 744183 | Time: 00:29:24 | Speed:  3919.4 nodes/s
+Nodes: 6934307 | LB:    6806.93 | UB:    6840.97 | Gap:   0.50% | Q: 743707 | Time: 00:29:29 | Speed:  3918.7 nodes/s
+Nodes: 6953352 | LB:    6806.95 | UB:    6840.97 | Gap:   0.50% | Q: 742590 | Time: 00:29:34 | Speed:  3918.4 nodes/s
+Nodes: 6971832 | LB:    6806.96 | UB:    6840.97 | Gap:   0.50% | Q: 742375 | Time: 00:29:39 | Speed:  3917.7 nodes/s
+Nodes: 6991243 | LB:    6806.98 | UB:    6840.97 | Gap:   0.50% | Q: 741393 | Time: 00:29:44 | Speed:  3917.6 nodes/s
+Nodes: 7009621 | LB:    6806.99 | UB:    6840.97 | Gap:   0.50% | Q: 740960 | Time: 00:29:49 | Speed:  3916.9 nodes/s
+Nodes: 7029144 | LB:    6807.01 | UB:    6840.97 | Gap:   0.50% | Q: 740265 | Time: 00:29:54 | Speed:  3916.9 nodes/s
+Nodes: 7047427 | LB:    6807.02 | UB:    6840.97 | Gap:   0.50% | Q: 739795 | Time: 00:29:59 | Speed:  3916.2 nodes/s
+Nodes: 7066940 | LB:    6807.04 | UB:    6840.97 | Gap:   0.50% | Q: 738844 | Time: 00:30:04 | Speed:  3916.1 nodes/s
+Nodes: 7084765 | LB:    6807.05 | UB:    6840.97 | Gap:   0.50% | Q: 738224 | Time: 00:30:09 | Speed:  3915.1 nodes/s
+Nodes: 7104135 | LB:    6807.07 | UB:    6840.97 | Gap:   0.50% | Q: 737244 | Time: 00:30:14 | Speed:  3915.0 nodes/s
+Nodes: 7122644 | LB:    6807.09 | UB:    6840.97 | Gap:   0.50% | Q: 736482 | Time: 00:30:19 | Speed:  3914.3 nodes/s
+Nodes: 7142249 | LB:    6807.10 | UB:    6840.97 | Gap:   0.50% | Q: 735852 | Time: 00:30:24 | Speed:  3914.3 nodes/s
+Nodes: 7160852 | LB:    6807.12 | UB:    6840.97 | Gap:   0.50% | Q: 735214 | Time: 00:30:29 | Speed:  3913.8 nodes/s
+Nodes: 7180069 | LB:    6807.14 | UB:    6840.97 | Gap:   0.50% | Q: 734432 | Time: 00:30:34 | Speed:  3913.6 nodes/s
+Nodes: 7198035 | LB:    6807.15 | UB:    6840.97 | Gap:   0.50% | Q: 733773 | Time: 00:30:39 | Speed:  3912.7 nodes/s
+Nodes: 7217186 | LB:    6807.16 | UB:    6840.97 | Gap:   0.50% | Q: 733419 | Time: 00:30:44 | Speed:  3912.4 nodes/s
+Nodes: 7235481 | LB:    6807.18 | UB:    6840.97 | Gap:   0.50% | Q: 732941 | Time: 00:30:49 | Speed:  3911.7 nodes/s
+Nodes: 7254966 | LB:    6807.19 | UB:    6840.97 | Gap:   0.50% | Q: 732467 | Time: 00:30:54 | Speed:  3911.7 nodes/s
+Nodes: 7272869 | LB:    6807.21 | UB:    6840.97 | Gap:   0.50% | Q: 732101 | Time: 00:30:59 | Speed:  3910.8 nodes/s
+Nodes: 7292696 | LB:    6807.22 | UB:    6840.97 | Gap:   0.50% | Q: 731794 | Time: 00:31:04 | Speed:  3910.9 nodes/s
+Nodes: 7310925 | LB:    6807.24 | UB:    6840.97 | Gap:   0.50% | Q: 731689 | Time: 00:31:09 | Speed:  3910.2 nodes/s
+Nodes: 7330659 | LB:    6807.25 | UB:    6840.97 | Gap:   0.50% | Q: 730801 | Time: 00:31:14 | Speed:  3910.3 nodes/s
+Nodes: 7348532 | LB:    6807.27 | UB:    6840.97 | Gap:   0.50% | Q: 729990 | Time: 00:31:19 | Speed:  3909.4 nodes/s
+Nodes: 7367912 | LB:    6807.28 | UB:    6840.97 | Gap:   0.49% | Q: 729006 | Time: 00:31:24 | Speed:  3909.3 nodes/s
+Nodes: 7385607 | LB:    6807.29 | UB:    6840.97 | Gap:   0.49% | Q: 728187 | Time: 00:31:29 | Speed:  3908.3 nodes/s
+Nodes: 7405544 | LB:    6807.30 | UB:    6840.97 | Gap:   0.49% | Q: 727870 | Time: 00:31:34 | Speed:  3908.5 nodes/s
+Nodes: 7423440 | LB:    6807.32 | UB:    6840.97 | Gap:   0.49% | Q: 727008 | Time: 00:31:39 | Speed:  3907.6 nodes/s
+Nodes: 7443220 | LB:    6807.33 | UB:    6840.97 | Gap:   0.49% | Q: 726467 | Time: 00:31:44 | Speed:  3907.7 nodes/s
+Nodes: 7461118 | LB:    6807.35 | UB:    6840.97 | Gap:   0.49% | Q: 725971 | Time: 00:31:49 | Speed:  3906.8 nodes/s
+Nodes: 7481056 | LB:    6807.36 | UB:    6840.97 | Gap:   0.49% | Q: 725127 | Time: 00:31:54 | Speed:  3907.0 nodes/s
+Nodes: 7498330 | LB:    6807.38 | UB:    6840.97 | Gap:   0.49% | Q: 724293 | Time: 00:31:59 | Speed:  3905.9 nodes/s
+Nodes: 7518432 | LB:    6807.39 | UB:    6840.97 | Gap:   0.49% | Q: 723810 | Time: 00:32:04 | Speed:  3906.1 nodes/s
+Nodes: 7536268 | LB:    6807.41 | UB:    6840.97 | Gap:   0.49% | Q: 723284 | Time: 00:32:09 | Speed:  3905.3 nodes/s
+Nodes: 7555543 | LB:    6807.42 | UB:    6840.97 | Gap:   0.49% | Q: 722212 | Time: 00:32:14 | Speed:  3905.1 nodes/s
+Nodes: 7573164 | LB:    6807.44 | UB:    6840.97 | Gap:   0.49% | Q: 720740 | Time: 00:32:19 | Speed:  3904.1 nodes/s
+Nodes: 7592791 | LB:    6807.45 | UB:    6840.97 | Gap:   0.49% | Q: 720096 | Time: 00:32:24 | Speed:  3904.2 nodes/s
+Nodes: 7610559 | LB:    6807.46 | UB:    6840.97 | Gap:   0.49% | Q: 719177 | Time: 00:32:29 | Speed:  3903.3 nodes/s
+Nodes: 7630306 | LB:    6807.47 | UB:    6840.97 | Gap:   0.49% | Q: 718624 | Time: 00:32:34 | Speed:  3903.4 nodes/s
+Nodes: 7648160 | LB:    6807.49 | UB:    6840.97 | Gap:   0.49% | Q: 717859 | Time: 00:32:39 | Speed:  3902.5 nodes/s
+Nodes: 7667925 | LB:    6807.50 | UB:    6840.97 | Gap:   0.49% | Q: 717069 | Time: 00:32:44 | Speed:  3902.6 nodes/s
+Nodes: 7685319 | LB:    6807.52 | UB:    6840.97 | Gap:   0.49% | Q: 715691 | Time: 00:32:49 | Speed:  3901.5 nodes/s
+Nodes: 7705331 | LB:    6807.53 | UB:    6840.97 | Gap:   0.49% | Q: 715229 | Time: 00:32:54 | Speed:  3901.7 nodes/s
+Nodes: 7722444 | LB:    6807.55 | UB:    6840.97 | Gap:   0.49% | Q: 714082 | Time: 00:32:59 | Speed:  3900.5 nodes/s
+Nodes: 7742324 | LB:    6807.56 | UB:    6840.97 | Gap:   0.49% | Q: 713792 | Time: 00:33:04 | Speed:  3900.7 nodes/s
+Nodes: 7759677 | LB:    6807.57 | UB:    6840.97 | Gap:   0.49% | Q: 713047 | Time: 00:33:09 | Speed:  3899.6 nodes/s
+Nodes: 7779498 | LB:    6807.58 | UB:    6840.97 | Gap:   0.49% | Q: 712702 | Time: 00:33:14 | Speed:  3899.7 nodes/s
+Nodes: 7796698 | LB:    6807.60 | UB:    6840.97 | Gap:   0.49% | Q: 711968 | Time: 00:33:19 | Speed:  3898.6 nodes/s
+Nodes: 7816701 | LB:    6807.61 | UB:    6840.97 | Gap:   0.49% | Q: 711390 | Time: 00:33:24 | Speed:  3898.8 nodes/s
+Nodes: 7833704 | LB:    6807.62 | UB:    6840.97 | Gap:   0.49% | Q: 710596 | Time: 00:33:29 | Speed:  3897.6 nodes/s
+Nodes: 7853844 | LB:    6807.64 | UB:    6840.97 | Gap:   0.49% | Q: 710027 | Time: 00:33:34 | Speed:  3897.8 nodes/s
+Nodes: 7870732 | LB:    6807.65 | UB:    6840.97 | Gap:   0.49% | Q: 709283 | Time: 00:33:39 | Speed:  3896.5 nodes/s
+Nodes: 7890990 | LB:    6807.66 | UB:    6840.97 | Gap:   0.49% | Q: 709106 | Time: 00:33:44 | Speed:  3896.9 nodes/s
+Nodes: 7908133 | LB:    6807.67 | UB:    6840.97 | Gap:   0.49% | Q: 708349 | Time: 00:33:49 | Speed:  3895.7 nodes/s
+Nodes: 7928349 | LB:    6807.69 | UB:    6840.97 | Gap:   0.49% | Q: 707942 | Time: 00:33:54 | Speed:  3896.1 nodes/s
+Nodes: 7945414 | LB:    6807.70 | UB:    6840.97 | Gap:   0.49% | Q: 706911 | Time: 00:33:59 | Speed:  3894.9 nodes/s
+Nodes: 7965576 | LB:    6807.72 | UB:    6840.97 | Gap:   0.49% | Q: 706548 | Time: 00:34:04 | Speed:  3895.3 nodes/s
+Nodes: 7982701 | LB:    6807.72 | UB:    6840.97 | Gap:   0.49% | Q: 705626 | Time: 00:34:09 | Speed:  3894.1 nodes/s
+Nodes: 8003042 | LB:    6807.74 | UB:    6840.97 | Gap:   0.49% | Q: 705325 | Time: 00:34:14 | Speed:  3894.5 nodes/s
+Nodes: 8020020 | LB:    6807.75 | UB:    6840.97 | Gap:   0.49% | Q: 704489 | Time: 00:34:19 | Speed:  3893.3 nodes/s
+Nodes: 8040314 | LB:    6807.77 | UB:    6840.97 | Gap:   0.49% | Q: 704287 | Time: 00:34:24 | Speed:  3893.7 nodes/s
+Nodes: 8057326 | LB:    6807.78 | UB:    6840.97 | Gap:   0.49% | Q: 703746 | Time: 00:34:29 | Speed:  3892.5 nodes/s
+Nodes: 8077531 | LB:    6807.79 | UB:    6840.97 | Gap:   0.49% | Q: 703480 | Time: 00:34:34 | Speed:  3892.8 nodes/s
+Nodes: 8094016 | LB:    6807.80 | UB:    6840.97 | Gap:   0.49% | Q: 702707 | Time: 00:34:39 | Speed:  3891.4 nodes/s
+Nodes: 8114458 | LB:    6807.82 | UB:    6840.97 | Gap:   0.49% | Q: 702441 | Time: 00:34:45 | Speed:  3891.8 nodes/s
+Nodes: 8131227 | LB:    6807.83 | UB:    6840.97 | Gap:   0.49% | Q: 701799 | Time: 00:34:50 | Speed:  3890.5 nodes/s
+Nodes: 8151631 | LB:    6807.85 | UB:    6840.97 | Gap:   0.49% | Q: 701162 | Time: 00:34:55 | Speed:  3891.0 nodes/s
+Nodes: 8168328 | LB:    6807.86 | UB:    6840.97 | Gap:   0.49% | Q: 700434 | Time: 00:35:00 | Speed:  3889.6 nodes/s
+Nodes: 8188647 | LB:    6807.87 | UB:    6840.97 | Gap:   0.49% | Q: 699993 | Time: 00:35:05 | Speed:  3890.0 nodes/s
+Nodes: 8205047 | LB:    6807.88 | UB:    6840.97 | Gap:   0.49% | Q: 699279 | Time: 00:35:10 | Speed:  3888.6 nodes/s
+Nodes: 8225463 | LB:    6807.90 | UB:    6840.97 | Gap:   0.49% | Q: 698813 | Time: 00:35:15 | Speed:  3889.0 nodes/s
+Nodes: 8242075 | LB:    6807.91 | UB:    6840.97 | Gap:   0.49% | Q: 698168 | Time: 00:35:20 | Speed:  3887.7 nodes/s
+Nodes: 8262676 | LB:    6807.92 | UB:    6840.97 | Gap:   0.49% | Q: 697871 | Time: 00:35:25 | Speed:  3888.2 nodes/s
+Nodes: 8279103 | LB:    6807.93 | UB:    6840.97 | Gap:   0.49% | Q: 697099 | Time: 00:35:30 | Speed:  3886.8 nodes/s
+Nodes: 8299559 | LB:    6807.95 | UB:    6840.97 | Gap:   0.48% | Q: 696454 | Time: 00:35:35 | Speed:  3887.2 nodes/s
+Nodes: 8315901 | LB:    6807.96 | UB:    6840.97 | Gap:   0.48% | Q: 695455 | Time: 00:35:40 | Speed:  3885.7 nodes/s
+Nodes: 8336530 | LB:    6807.97 | UB:    6840.97 | Gap:   0.48% | Q: 695240 | Time: 00:35:45 | Speed:  3886.3 nodes/s
+Nodes: 8352951 | LB:    6807.98 | UB:    6840.97 | Gap:   0.48% | Q: 694429 | Time: 00:35:50 | Speed:  3884.8 nodes/s
+Nodes: 8373481 | LB:    6807.99 | UB:    6840.97 | Gap:   0.48% | Q: 693979 | Time: 00:35:55 | Speed:  3885.4 nodes/s
+Nodes: 8390286 | LB:    6808.01 | UB:    6840.97 | Gap:   0.48% | Q: 693295 | Time: 00:36:00 | Speed:  3884.1 nodes/s
+Nodes: 8410612 | LB:    6808.02 | UB:    6840.97 | Gap:   0.48% | Q: 692834 | Time: 00:36:05 | Speed:  3884.5 nodes/s
+Nodes: 8427573 | LB:    6808.03 | UB:    6840.97 | Gap:   0.48% | Q: 692256 | Time: 00:36:10 | Speed:  3883.4 nodes/s
+Nodes: 8448331 | LB:    6808.04 | UB:    6840.97 | Gap:   0.48% | Q: 692180 | Time: 00:36:15 | Speed:  3884.0 nodes/s
+Nodes: 8465352 | LB:    6808.06 | UB:    6840.97 | Gap:   0.48% | Q: 691637 | Time: 00:36:20 | Speed:  3882.9 nodes/s
+Nodes: 8485549 | LB:    6808.07 | UB:    6840.97 | Gap:   0.48% | Q: 691087 | Time: 00:36:25 | Speed:  3883.2 nodes/s
+Nodes: 8502218 | LB:    6808.08 | UB:    6840.97 | Gap:   0.48% | Q: 690045 | Time: 00:36:30 | Speed:  3882.0 nodes/s
+Nodes: 8522385 | LB:    6808.09 | UB:    6840.97 | Gap:   0.48% | Q: 689354 | Time: 00:36:35 | Speed:  3882.3 nodes/s
+Nodes: 8539053 | LB:    6808.11 | UB:    6840.97 | Gap:   0.48% | Q: 688468 | Time: 00:36:40 | Speed:  3881.0 nodes/s
+Nodes: 8559325 | LB:    6808.12 | UB:    6840.97 | Gap:   0.48% | Q: 687814 | Time: 00:36:45 | Speed:  3881.4 nodes/s
+Nodes: 8576389 | LB:    6808.13 | UB:    6840.97 | Gap:   0.48% | Q: 687393 | Time: 00:36:50 | Speed:  3880.3 nodes/s
+Nodes: 8596938 | LB:    6808.14 | UB:    6840.97 | Gap:   0.48% | Q: 686666 | Time: 00:36:55 | Speed:  3880.8 nodes/s
+Nodes: 8613403 | LB:    6808.16 | UB:    6840.97 | Gap:   0.48% | Q: 685596 | Time: 00:37:00 | Speed:  3879.5 nodes/s
+Nodes: 8633958 | LB:    6808.16 | UB:    6840.97 | Gap:   0.48% | Q: 685105 | Time: 00:37:05 | Speed:  3880.0 nodes/s
+Nodes: 8650702 | LB:    6808.18 | UB:    6840.97 | Gap:   0.48% | Q: 684293 | Time: 00:37:10 | Speed:  3878.8 nodes/s
+Nodes: 8671430 | LB:    6808.19 | UB:    6840.97 | Gap:   0.48% | Q: 683809 | Time: 00:37:15 | Speed:  3879.4 nodes/s
+Nodes: 8688174 | LB:    6808.20 | UB:    6840.97 | Gap:   0.48% | Q: 683333 | Time: 00:37:20 | Speed:  3878.2 nodes/s
+Nodes: 8708857 | LB:    6808.22 | UB:    6840.97 | Gap:   0.48% | Q: 683001 | Time: 00:37:25 | Speed:  3878.8 nodes/s
+Nodes: 8725376 | LB:    6808.23 | UB:    6840.97 | Gap:   0.48% | Q: 682364 | Time: 00:37:30 | Speed:  3877.5 nodes/s
+Nodes: 8745747 | LB:    6808.24 | UB:    6840.97 | Gap:   0.48% | Q: 682231 | Time: 00:37:35 | Speed:  3877.9 nodes/s
+Nodes: 8762569 | LB:    6808.25 | UB:    6840.97 | Gap:   0.48% | Q: 681603 | Time: 00:37:40 | Speed:  3876.8 nodes/s
+Nodes: 8782956 | LB:    6808.26 | UB:    6840.97 | Gap:   0.48% | Q: 681112 | Time: 00:37:45 | Speed:  3877.2 nodes/s
+Nodes: 8800117 | LB:    6808.28 | UB:    6840.97 | Gap:   0.48% | Q: 680988 | Time: 00:37:50 | Speed:  3876.2 nodes/s
+Nodes: 8820564 | LB:    6808.29 | UB:    6840.97 | Gap:   0.48% | Q: 680484 | Time: 00:37:55 | Speed:  3876.7 nodes/s
+Nodes: 8837415 | LB:    6808.30 | UB:    6840.97 | Gap:   0.48% | Q: 679978 | Time: 00:38:00 | Speed:  3875.6 nodes/s
+Nodes: 8857621 | LB:    6808.31 | UB:    6840.97 | Gap:   0.48% | Q: 679069 | Time: 00:38:05 | Speed:  3875.9 nodes/s
+Nodes: 8874329 | LB:    6808.33 | UB:    6840.97 | Gap:   0.48% | Q: 678838 | Time: 00:38:10 | Speed:  3874.7 nodes/s
+Nodes: 8894815 | LB:    6808.34 | UB:    6840.97 | Gap:   0.48% | Q: 678220 | Time: 00:38:15 | Speed:  3875.2 nodes/s
+Nodes: 8911864 | LB:    6808.35 | UB:    6840.97 | Gap:   0.48% | Q: 677658 | Time: 00:38:20 | Speed:  3874.2 nodes/s
+Nodes: 8931888 | LB:    6808.36 | UB:    6840.97 | Gap:   0.48% | Q: 677087 | Time: 00:38:25 | Speed:  3874.5 nodes/s
+Nodes: 8948754 | LB:    6808.38 | UB:    6840.97 | Gap:   0.48% | Q: 676445 | Time: 00:38:30 | Speed:  3873.4 nodes/s
+Nodes: 8968696 | LB:    6808.39 | UB:    6840.97 | Gap:   0.48% | Q: 675793 | Time: 00:38:35 | Speed:  3873.6 nodes/s
+Nodes: 8985669 | LB:    6808.40 | UB:    6840.97 | Gap:   0.48% | Q: 675488 | Time: 00:38:40 | Speed:  3872.6 nodes/s
+Nodes: 9005937 | LB:    6808.41 | UB:    6840.97 | Gap:   0.48% | Q: 674831 | Time: 00:38:45 | Speed:  3873.0 nodes/s
+Nodes: 9022689 | LB:    6808.42 | UB:    6840.97 | Gap:   0.48% | Q: 674370 | Time: 00:38:50 | Speed:  3871.8 nodes/s
+Nodes: 9043037 | LB:    6808.43 | UB:    6840.97 | Gap:   0.48% | Q: 673617 | Time: 00:38:55 | Speed:  3872.3 nodes/s
+Nodes: 9059890 | LB:    6808.45 | UB:    6840.97 | Gap:   0.48% | Q: 673152 | Time: 00:39:00 | Speed:  3871.2 nodes/s
+Nodes: 9080183 | LB:    6808.46 | UB:    6840.97 | Gap:   0.48% | Q: 672598 | Time: 00:39:05 | Speed:  3871.6 nodes/s
+Nodes: 9096896 | LB:    6808.47 | UB:    6840.97 | Gap:   0.48% | Q: 672172 | Time: 00:39:10 | Speed:  3870.4 nodes/s
+Nodes: 9117460 | LB:    6808.48 | UB:    6840.97 | Gap:   0.48% | Q: 671642 | Time: 00:39:15 | Speed:  3870.9 nodes/s
+Nodes: 9133981 | LB:    6808.49 | UB:    6840.97 | Gap:   0.48% | Q: 671060 | Time: 00:39:20 | Speed:  3869.7 nodes/s
+Nodes: 9154656 | LB:    6808.50 | UB:    6840.97 | Gap:   0.48% | Q: 670630 | Time: 00:39:25 | Speed:  3870.2 nodes/s
+Nodes: 9171546 | LB:    6808.51 | UB:    6840.97 | Gap:   0.48% | Q: 670271 | Time: 00:39:30 | Speed:  3869.2 nodes/s
+Nodes: 9192351 | LB:    6808.52 | UB:    6840.97 | Gap:   0.48% | Q: 670172 | Time: 00:39:35 | Speed:  3869.8 nodes/s
+Nodes: 9209057 | LB:    6808.53 | UB:    6840.97 | Gap:   0.48% | Q: 669796 | Time: 00:39:40 | Speed:  3868.6 nodes/s
+Nodes: 9229613 | LB:    6808.55 | UB:    6840.97 | Gap:   0.48% | Q: 669314 | Time: 00:39:45 | Speed:  3869.1 nodes/s
+Nodes: 9246066 | LB:    6808.56 | UB:    6840.97 | Gap:   0.48% | Q: 668961 | Time: 00:39:50 | Speed:  3867.9 nodes/s
+Nodes: 9266741 | LB:    6808.57 | UB:    6840.97 | Gap:   0.48% | Q: 668240 | Time: 00:39:55 | Speed:  3868.5 nodes/s
+Nodes: 9283194 | LB:    6808.58 | UB:    6840.97 | Gap:   0.48% | Q: 667709 | Time: 00:40:00 | Speed:  3867.2 nodes/s
+Nodes: 9303666 | LB:    6808.59 | UB:    6840.97 | Gap:   0.48% | Q: 666901 | Time: 00:40:05 | Speed:  3867.7 nodes/s
+Nodes: 9319873 | LB:    6808.60 | UB:    6840.97 | Gap:   0.48% | Q: 666223 | Time: 00:40:10 | Speed:  3866.4 nodes/s
+Nodes: 9340339 | LB:    6808.62 | UB:    6840.97 | Gap:   0.48% | Q: 665665 | Time: 00:40:15 | Speed:  3866.9 nodes/s
+Nodes: 9356772 | LB:    6808.63 | UB:    6840.97 | Gap:   0.47% | Q: 665016 | Time: 00:40:20 | Speed:  3865.6 nodes/s
+Nodes: 9377348 | LB:    6808.64 | UB:    6840.97 | Gap:   0.47% | Q: 664492 | Time: 00:40:25 | Speed:  3866.1 nodes/s
+Nodes: 9393615 | LB:    6808.65 | UB:    6840.97 | Gap:   0.47% | Q: 663848 | Time: 00:40:30 | Speed:  3864.9 nodes/s
+Nodes: 9413913 | LB:    6808.66 | UB:    6840.97 | Gap:   0.47% | Q: 662957 | Time: 00:40:35 | Speed:  3865.3 nodes/s
+Nodes: 9430742 | LB:    6808.67 | UB:    6840.97 | Gap:   0.47% | Q: 662434 | Time: 00:40:40 | Speed:  3864.2 nodes/s
+Nodes: 9451168 | LB:    6808.69 | UB:    6840.97 | Gap:   0.47% | Q: 661825 | Time: 00:40:45 | Speed:  3864.7 nodes/s
+Nodes: 9468279 | LB:    6808.70 | UB:    6840.97 | Gap:   0.47% | Q: 661133 | Time: 00:40:50 | Speed:  3863.7 nodes/s
+Nodes: 9488538 | LB:    6808.70 | UB:    6840.97 | Gap:   0.47% | Q: 660074 | Time: 00:40:55 | Speed:  3864.1 nodes/s
+Nodes: 9505093 | LB:    6808.72 | UB:    6840.97 | Gap:   0.47% | Q: 659419 | Time: 00:41:00 | Speed:  3863.0 nodes/s
+Nodes: 9524630 | LB:    6808.73 | UB:    6840.97 | Gap:   0.47% | Q: 658275 | Time: 00:41:05 | Speed:  3863.1 nodes/s
+Nodes: 9542153 | LB:    6808.74 | UB:    6840.97 | Gap:   0.47% | Q: 657856 | Time: 00:41:10 | Speed:  3862.3 nodes/s
+Nodes: 9561922 | LB:    6808.75 | UB:    6840.97 | Gap:   0.47% | Q: 657007 | Time: 00:41:15 | Speed:  3862.5 nodes/s
+Nodes: 9579366 | LB:    6808.76 | UB:    6840.97 | Gap:   0.47% | Q: 656447 | Time: 00:41:20 | Speed:  3861.7 nodes/s
+Nodes: 9598661 | LB:    6808.77 | UB:    6840.97 | Gap:   0.47% | Q: 655126 | Time: 00:41:25 | Speed:  3861.7 nodes/s
+Nodes: 9615998 | LB:    6808.78 | UB:    6840.97 | Gap:   0.47% | Q: 654525 | Time: 00:41:30 | Speed:  3860.9 nodes/s
+Nodes: 9635522 | LB:    6808.79 | UB:    6840.97 | Gap:   0.47% | Q: 653720 | Time: 00:41:35 | Speed:  3861.0 nodes/s
+Nodes: 9653450 | LB:    6808.81 | UB:    6840.97 | Gap:   0.47% | Q: 653484 | Time: 00:41:40 | Speed:  3860.4 nodes/s
+Nodes: 9673319 | LB:    6808.81 | UB:    6840.97 | Gap:   0.47% | Q: 652731 | Time: 00:41:45 | Speed:  3860.7 nodes/s
+Nodes: 9690776 | LB:    6808.83 | UB:    6840.97 | Gap:   0.47% | Q: 651893 | Time: 00:41:50 | Speed:  3859.9 nodes/s
+Nodes: 9709894 | LB:    6808.84 | UB:    6840.97 | Gap:   0.47% | Q: 650714 | Time: 00:41:55 | Speed:  3859.8 nodes/s
+Nodes: 9727593 | LB:    6808.85 | UB:    6840.97 | Gap:   0.47% | Q: 650198 | Time: 00:42:00 | Speed:  3859.2 nodes/s
+Nodes: 9746569 | LB:    6808.86 | UB:    6840.97 | Gap:   0.47% | Q: 649213 | Time: 00:42:05 | Speed:  3859.1 nodes/s
+Nodes: 9764121 | LB:    6808.87 | UB:    6840.97 | Gap:   0.47% | Q: 648735 | Time: 00:42:10 | Speed:  3858.4 nodes/s
+Nodes: 9782639 | LB:    6808.88 | UB:    6840.97 | Gap:   0.47% | Q: 648010 | Time: 00:42:15 | Speed:  3858.1 nodes/s
+Nodes: 9800916 | LB:    6808.89 | UB:    6840.97 | Gap:   0.47% | Q: 647570 | Time: 00:42:20 | Speed:  3857.6 nodes/s
+Nodes: 9819432 | LB:    6808.90 | UB:    6840.97 | Gap:   0.47% | Q: 646867 | Time: 00:42:25 | Speed:  3857.3 nodes/s
+Nodes: 9837692 | LB:    6808.91 | UB:    6840.97 | Gap:   0.47% | Q: 646133 | Time: 00:42:30 | Speed:  3856.9 nodes/s
+Nodes: 9855840 | LB:    6808.92 | UB:    6840.97 | Gap:   0.47% | Q: 645200 | Time: 00:42:35 | Speed:  3856.5 nodes/s
+Nodes: 9874556 | LB:    6808.93 | UB:    6840.97 | Gap:   0.47% | Q: 644946 | Time: 00:42:40 | Speed:  3856.2 nodes/s
+Nodes: 9893077 | LB:    6808.94 | UB:    6840.97 | Gap:   0.47% | Q: 644160 | Time: 00:42:45 | Speed:  3855.9 nodes/s
+Nodes: 9911710 | LB:    6808.95 | UB:    6840.97 | Gap:   0.47% | Q: 643423 | Time: 00:42:50 | Speed:  3855.7 nodes/s
+Nodes: 9930198 | LB:    6808.96 | UB:    6840.97 | Gap:   0.47% | Q: 642963 | Time: 00:42:55 | Speed:  3855.3 nodes/s
+Nodes: 9948868 | LB:    6808.97 | UB:    6840.97 | Gap:   0.47% | Q: 642496 | Time: 00:43:00 | Speed:  3855.1 nodes/s
+Nodes: 9966992 | LB:    6808.98 | UB:    6840.97 | Gap:   0.47% | Q: 642139 | Time: 00:43:05 | Speed:  3854.6 nodes/s
+Nodes: 9985697 | LB:    6808.99 | UB:    6840.97 | Gap:   0.47% | Q: 641495 | Time: 00:43:10 | Speed:  3854.4 nodes/s
+Nodes: 10003784 | LB:    6809.00 | UB:    6840.97 | Gap:   0.47% | Q: 641198 | Time: 00:43:15 | Speed:  3853.9 nodes/s
+Nodes: 10023011 | LB:    6809.01 | UB:    6840.97 | Gap:   0.47% | Q: 640463 | Time: 00:43:20 | Speed:  3853.9 nodes/s
+Nodes: 10040597 | LB:    6809.03 | UB:    6840.97 | Gap:   0.47% | Q: 639747 | Time: 00:43:25 | Speed:  3853.3 nodes/s
+Nodes: 10059647 | LB:    6809.03 | UB:    6840.97 | Gap:   0.47% | Q: 639409 | Time: 00:43:30 | Speed:  3853.2 nodes/s
+Nodes: 10077778 | LB:    6809.05 | UB:    6840.97 | Gap:   0.47% | Q: 638850 | Time: 00:43:35 | Speed:  3852.7 nodes/s
+Nodes: 10096670 | LB:    6809.06 | UB:    6840.97 | Gap:   0.47% | Q: 637931 | Time: 00:43:40 | Speed:  3852.6 nodes/s
+Nodes: 10114120 | LB:    6809.06 | UB:    6840.97 | Gap:   0.47% | Q: 637103 | Time: 00:43:45 | Speed:  3851.9 nodes/s
+Nodes: 10133339 | LB:    6809.08 | UB:    6840.97 | Gap:   0.47% | Q: 636547 | Time: 00:43:50 | Speed:  3851.8 nodes/s
+Nodes: 10151233 | LB:    6809.08 | UB:    6840.97 | Gap:   0.47% | Q: 635861 | Time: 00:43:55 | Speed:  3851.3 nodes/s
+Nodes: 10170506 | LB:    6809.09 | UB:    6840.97 | Gap:   0.47% | Q: 635239 | Time: 00:44:00 | Speed:  3851.3 nodes/s
+Nodes: 10188155 | LB:    6809.10 | UB:    6840.97 | Gap:   0.47% | Q: 634862 | Time: 00:44:05 | Speed:  3850.7 nodes/s
+Nodes: 10207492 | LB:    6809.12 | UB:    6840.97 | Gap:   0.47% | Q: 634282 | Time: 00:44:10 | Speed:  3850.7 nodes/s
+Nodes: 10224697 | LB:    6809.12 | UB:    6840.97 | Gap:   0.47% | Q: 633309 | Time: 00:44:15 | Speed:  3849.9 nodes/s
+Nodes: 10244087 | LB:    6809.14 | UB:    6840.97 | Gap:   0.47% | Q: 632649 | Time: 00:44:20 | Speed:  3850.0 nodes/s
+Nodes: 10261506 | LB:    6809.15 | UB:    6840.97 | Gap:   0.47% | Q: 631628 | Time: 00:44:25 | Speed:  3849.3 nodes/s
+Nodes: 10281037 | LB:    6809.16 | UB:    6840.97 | Gap:   0.47% | Q: 631152 | Time: 00:44:30 | Speed:  3849.4 nodes/s
+Nodes: 10298225 | LB:    6809.17 | UB:    6840.97 | Gap:   0.47% | Q: 630358 | Time: 00:44:35 | Speed:  3848.6 nodes/s
+Nodes: 10317708 | LB:    6809.18 | UB:    6840.97 | Gap:   0.47% | Q: 629658 | Time: 00:44:40 | Speed:  3848.6 nodes/s
+Nodes: 10335260 | LB:    6809.19 | UB:    6840.97 | Gap:   0.47% | Q: 629035 | Time: 00:44:45 | Speed:  3848.0 nodes/s
+Nodes: 10354610 | LB:    6809.20 | UB:    6840.97 | Gap:   0.47% | Q: 628124 | Time: 00:44:50 | Speed:  3848.0 nodes/s
+Nodes: 10371578 | LB:    6809.21 | UB:    6840.97 | Gap:   0.47% | Q: 627198 | Time: 00:44:55 | Speed:  3847.2 nodes/s
+Nodes: 10391264 | LB:    6809.22 | UB:    6840.97 | Gap:   0.47% | Q: 626388 | Time: 00:45:00 | Speed:  3847.3 nodes/s
+Nodes: 10408584 | LB:    6809.23 | UB:    6840.97 | Gap:   0.47% | Q: 625684 | Time: 00:45:05 | Speed:  3846.6 nodes/s
+Nodes: 10428101 | LB:    6809.24 | UB:    6840.97 | Gap:   0.47% | Q: 624661 | Time: 00:45:10 | Speed:  3846.7 nodes/s
+Nodes: 10445432 | LB:    6809.25 | UB:    6840.97 | Gap:   0.47% | Q: 623939 | Time: 00:45:15 | Speed:  3846.0 nodes/s
+Nodes: 10464905 | LB:    6809.26 | UB:    6840.97 | Gap:   0.47% | Q: 623011 | Time: 00:45:20 | Speed:  3846.1 nodes/s
+Nodes: 10481707 | LB:    6809.27 | UB:    6840.97 | Gap:   0.47% | Q: 621738 | Time: 00:45:25 | Speed:  3845.2 nodes/s
+Nodes: 10501637 | LB:    6809.28 | UB:    6840.97 | Gap:   0.47% | Q: 621441 | Time: 00:45:30 | Speed:  3845.5 nodes/s
+Nodes: 10518852 | LB:    6809.29 | UB:    6840.97 | Gap:   0.47% | Q: 620551 | Time: 00:45:35 | Speed:  3844.7 nodes/s
+Nodes: 10538602 | LB:    6809.29 | UB:    6840.97 | Gap:   0.47% | Q: 619768 | Time: 00:45:40 | Speed:  3844.9 nodes/s
+Nodes: 10555829 | LB:    6809.31 | UB:    6840.97 | Gap:   0.46% | Q: 619095 | Time: 00:45:45 | Speed:  3844.2 nodes/s
+Nodes: 10575540 | LB:    6809.32 | UB:    6840.97 | Gap:   0.46% | Q: 618276 | Time: 00:45:50 | Speed:  3844.3 nodes/s
+Nodes: 10592492 | LB:    6809.33 | UB:    6840.97 | Gap:   0.46% | Q: 617581 | Time: 00:45:55 | Speed:  3843.5 nodes/s
+Nodes: 10612792 | LB:    6809.33 | UB:    6840.97 | Gap:   0.46% | Q: 617184 | Time: 00:46:00 | Speed:  3843.9 nodes/s
+Nodes: 10629616 | LB:    6809.34 | UB:    6840.97 | Gap:   0.46% | Q: 616227 | Time: 00:46:05 | Speed:  3843.0 nodes/s
+Nodes: 10649691 | LB:    6809.35 | UB:    6840.97 | Gap:   0.46% | Q: 615385 | Time: 00:46:10 | Speed:  3843.3 nodes/s
+Nodes: 10666142 | LB:    6809.36 | UB:    6840.97 | Gap:   0.46% | Q: 614369 | Time: 00:46:15 | Speed:  3842.3 nodes/s
+Nodes: 10686213 | LB:    6809.37 | UB:    6840.97 | Gap:   0.46% | Q: 614011 | Time: 00:46:20 | Speed:  3842.6 nodes/s
+Nodes: 10703025 | LB:    6809.38 | UB:    6840.97 | Gap:   0.46% | Q: 613413 | Time: 00:46:26 | Speed:  3841.7 nodes/s
+Nodes: 10723062 | LB:    6809.39 | UB:    6840.97 | Gap:   0.46% | Q: 612940 | Time: 00:46:31 | Speed:  3842.0 nodes/s
+Nodes: 10739591 | LB:    6809.40 | UB:    6840.97 | Gap:   0.46% | Q: 612349 | Time: 00:46:36 | Speed:  3841.0 nodes/s
+Nodes: 10759632 | LB:    6809.41 | UB:    6840.97 | Gap:   0.46% | Q: 611595 | Time: 00:46:41 | Speed:  3841.3 nodes/s
+Nodes: 10776318 | LB:    6809.42 | UB:    6840.97 | Gap:   0.46% | Q: 611034 | Time: 00:46:46 | Speed:  3840.4 nodes/s
+Nodes: 10796719 | LB:    6809.43 | UB:    6840.97 | Gap:   0.46% | Q: 610267 | Time: 00:46:51 | Speed:  3840.8 nodes/s
+Nodes: 10813033 | LB:    6809.43 | UB:    6840.97 | Gap:   0.46% | Q: 609430 | Time: 00:46:56 | Speed:  3839.8 nodes/s
+Nodes: 10833459 | LB:    6809.45 | UB:    6840.97 | Gap:   0.46% | Q: 608765 | Time: 00:47:01 | Speed:  3840.2 nodes/s
+Nodes: 10849799 | LB:    6809.45 | UB:    6840.97 | Gap:   0.46% | Q: 608009 | Time: 00:47:06 | Speed:  3839.2 nodes/s
+Nodes: 10870052 | LB:    6809.46 | UB:    6840.97 | Gap:   0.46% | Q: 607431 | Time: 00:47:11 | Speed:  3839.6 nodes/s
+Nodes: 10886321 | LB:    6809.47 | UB:    6840.97 | Gap:   0.46% | Q: 606791 | Time: 00:47:16 | Speed:  3838.5 nodes/s
+Nodes: 10906962 | LB:    6809.48 | UB:    6840.97 | Gap:   0.46% | Q: 606154 | Time: 00:47:21 | Speed:  3839.0 nodes/s
+Nodes: 10923173 | LB:    6809.49 | UB:    6840.97 | Gap:   0.46% | Q: 605293 | Time: 00:47:26 | Speed:  3838.0 nodes/s
+Nodes: 10943602 | LB:    6809.50 | UB:    6840.97 | Gap:   0.46% | Q: 604781 | Time: 00:47:31 | Speed:  3838.4 nodes/s
+Nodes: 10959643 | LB:    6809.51 | UB:    6840.97 | Gap:   0.46% | Q: 604145 | Time: 00:47:36 | Speed:  3837.3 nodes/s
+Nodes: 10980130 | LB:    6809.52 | UB:    6840.97 | Gap:   0.46% | Q: 603243 | Time: 00:47:41 | Speed:  3837.7 nodes/s
+Nodes: 10996304 | LB:    6809.53 | UB:    6840.97 | Gap:   0.46% | Q: 602512 | Time: 00:47:46 | Speed:  3836.6 nodes/s
+Nodes: 11016703 | LB:    6809.54 | UB:    6840.97 | Gap:   0.46% | Q: 601643 | Time: 00:47:51 | Speed:  3837.1 nodes/s
+Nodes: 11032665 | LB:    6809.55 | UB:    6840.97 | Gap:   0.46% | Q: 600678 | Time: 00:47:56 | Speed:  3835.9 nodes/s
+Nodes: 11053027 | LB:    6809.56 | UB:    6840.97 | Gap:   0.46% | Q: 599853 | Time: 00:48:01 | Speed:  3836.3 nodes/s
+Nodes: 11068523 | LB:    6809.57 | UB:    6840.97 | Gap:   0.46% | Q: 598875 | Time: 00:48:06 | Speed:  3835.1 nodes/s
+Nodes: 11089522 | LB:    6809.58 | UB:    6840.97 | Gap:   0.46% | Q: 598302 | Time: 00:48:11 | Speed:  3835.7 nodes/s
+Nodes: 11105882 | LB:    6809.58 | UB:    6840.97 | Gap:   0.46% | Q: 598023 | Time: 00:48:16 | Speed:  3834.7 nodes/s
+Nodes: 11126462 | LB:    6809.59 | UB:    6840.97 | Gap:   0.46% | Q: 597161 | Time: 00:48:21 | Speed:  3835.2 nodes/s
+Nodes: 11142539 | LB:    6809.60 | UB:    6840.97 | Gap:   0.46% | Q: 596851 | Time: 00:48:26 | Speed:  3834.1 nodes/s
+Nodes: 11163008 | LB:    6809.61 | UB:    6840.97 | Gap:   0.46% | Q: 595762 | Time: 00:48:31 | Speed:  3834.6 nodes/s
+Nodes: 11178980 | LB:    6809.62 | UB:    6840.97 | Gap:   0.46% | Q: 595101 | Time: 00:48:36 | Speed:  3833.4 nodes/s
+Nodes: 11199658 | LB:    6809.63 | UB:    6840.97 | Gap:   0.46% | Q: 594646 | Time: 00:48:41 | Speed:  3834.0 nodes/s
+Nodes: 11215626 | LB:    6809.64 | UB:    6840.97 | Gap:   0.46% | Q: 594013 | Time: 00:48:46 | Speed:  3832.9 nodes/s
+Nodes: 11236709 | LB:    6809.64 | UB:    6840.97 | Gap:   0.46% | Q: 593401 | Time: 00:48:51 | Speed:  3833.5 nodes/s
+Nodes: 11252694 | LB:    6809.66 | UB:    6840.97 | Gap:   0.46% | Q: 592748 | Time: 00:48:56 | Speed:  3832.4 nodes/s
+Nodes: 11273391 | LB:    6809.66 | UB:    6840.97 | Gap:   0.46% | Q: 592124 | Time: 00:49:01 | Speed:  3832.9 nodes/s
+Nodes: 11289298 | LB:    6809.67 | UB:    6840.97 | Gap:   0.46% | Q: 591215 | Time: 00:49:06 | Speed:  3831.8 nodes/s
+Nodes: 11309926 | LB:    6809.68 | UB:    6840.97 | Gap:   0.46% | Q: 590489 | Time: 00:49:11 | Speed:  3832.3 nodes/s
+Nodes: 11325764 | LB:    6809.69 | UB:    6840.97 | Gap:   0.46% | Q: 589846 | Time: 00:49:16 | Speed:  3831.2 nodes/s
+Nodes: 11346213 | LB:    6809.70 | UB:    6840.97 | Gap:   0.46% | Q: 588908 | Time: 00:49:21 | Speed:  3831.6 nodes/s
+Nodes: 11362349 | LB:    6809.71 | UB:    6840.97 | Gap:   0.46% | Q: 588619 | Time: 00:49:26 | Speed:  3830.6 nodes/s
+Nodes: 11382485 | LB:    6809.72 | UB:    6840.97 | Gap:   0.46% | Q: 587473 | Time: 00:49:31 | Speed:  3830.9 nodes/s
+Nodes: 11398776 | LB:    6809.73 | UB:    6840.97 | Gap:   0.46% | Q: 587042 | Time: 00:49:36 | Speed:  3829.9 nodes/s
+Nodes: 11419279 | LB:    6809.74 | UB:    6840.97 | Gap:   0.46% | Q: 586057 | Time: 00:49:41 | Speed:  3830.4 nodes/s
+Nodes: 11435215 | LB:    6809.75 | UB:    6840.97 | Gap:   0.46% | Q: 585634 | Time: 00:49:46 | Speed:  3829.3 nodes/s
+Nodes: 11455929 | LB:    6809.76 | UB:    6840.97 | Gap:   0.46% | Q: 584814 | Time: 00:49:51 | Speed:  3829.8 nodes/s
+Nodes: 11472091 | LB:    6809.76 | UB:    6840.97 | Gap:   0.46% | Q: 583975 | Time: 00:49:56 | Speed:  3828.8 nodes/s
+Nodes: 11492682 | LB:    6809.77 | UB:    6840.97 | Gap:   0.46% | Q: 583010 | Time: 00:50:01 | Speed:  3829.3 nodes/s
+Nodes: 11508877 | LB:    6809.78 | UB:    6840.97 | Gap:   0.46% | Q: 582326 | Time: 00:50:06 | Speed:  3828.3 nodes/s
+Nodes: 11529427 | LB:    6809.79 | UB:    6840.97 | Gap:   0.46% | Q: 581475 | Time: 00:50:11 | Speed:  3828.7 nodes/s
+Nodes: 11545584 | LB:    6809.80 | UB:    6840.97 | Gap:   0.46% | Q: 580856 | Time: 00:50:16 | Speed:  3827.7 nodes/s
+Nodes: 11566466 | LB:    6809.81 | UB:    6840.97 | Gap:   0.46% | Q: 580450 | Time: 00:50:21 | Speed:  3828.3 nodes/s
+Nodes: 11582601 | LB:    6809.82 | UB:    6840.97 | Gap:   0.46% | Q: 579965 | Time: 00:50:26 | Speed:  3827.3 nodes/s
+Nodes: 11603543 | LB:    6809.83 | UB:    6840.97 | Gap:   0.46% | Q: 579472 | Time: 00:50:31 | Speed:  3827.9 nodes/s
+Nodes: 11619688 | LB:    6809.83 | UB:    6840.97 | Gap:   0.46% | Q: 578850 | Time: 00:50:36 | Speed:  3826.9 nodes/s
+Nodes: 11639374 | LB:    6809.84 | UB:    6840.97 | Gap:   0.46% | Q: 578169 | Time: 00:50:41 | Speed:  3827.1 nodes/s
+Nodes: 11655917 | LB:    6809.85 | UB:    6840.97 | Gap:   0.46% | Q: 577825 | Time: 00:50:46 | Speed:  3826.2 nodes/s
+Nodes: 11675801 | LB:    6809.86 | UB:    6840.97 | Gap:   0.46% | Q: 577259 | Time: 00:50:51 | Speed:  3826.5 nodes/s
+Nodes: 11692640 | LB:    6809.87 | UB:    6840.97 | Gap:   0.46% | Q: 576625 | Time: 00:50:56 | Speed:  3825.7 nodes/s
+Nodes: 11712870 | LB:    6809.88 | UB:    6840.97 | Gap:   0.46% | Q: 576045 | Time: 00:51:01 | Speed:  3826.1 nodes/s
+Nodes: 11729622 | LB:    6809.88 | UB:    6840.97 | Gap:   0.46% | Q: 575468 | Time: 00:51:06 | Speed:  3825.3 nodes/s
+Nodes: 11749461 | LB:    6809.89 | UB:    6840.97 | Gap:   0.46% | Q: 574767 | Time: 00:51:11 | Speed:  3825.5 nodes/s
+Nodes: 11766445 | LB:    6809.90 | UB:    6840.97 | Gap:   0.46% | Q: 573899 | Time: 00:51:16 | Speed:  3824.8 nodes/s
+Nodes: 11785933 | LB:    6809.91 | UB:    6840.97 | Gap:   0.46% | Q: 573245 | Time: 00:51:21 | Speed:  3824.9 nodes/s
+Nodes: 11803043 | LB:    6809.92 | UB:    6840.97 | Gap:   0.46% | Q: 572546 | Time: 00:51:26 | Speed:  3824.3 nodes/s
+Nodes: 11822572 | LB:    6809.92 | UB:    6840.97 | Gap:   0.46% | Q: 571770 | Time: 00:51:31 | Speed:  3824.4 nodes/s
+Nodes: 11839708 | LB:    6809.93 | UB:    6840.97 | Gap:   0.46% | Q: 571208 | Time: 00:51:36 | Speed:  3823.7 nodes/s
+Nodes: 11859652 | LB:    6809.94 | UB:    6840.97 | Gap:   0.46% | Q: 570758 | Time: 00:51:41 | Speed:  3824.0 nodes/s
+Nodes: 11876564 | LB:    6809.95 | UB:    6840.97 | Gap:   0.46% | Q: 570020 | Time: 00:51:46 | Speed:  3823.3 nodes/s
+Nodes: 11896196 | LB:    6809.96 | UB:    6840.97 | Gap:   0.46% | Q: 569500 | Time: 00:51:51 | Speed:  3823.4 nodes/s
+Nodes: 11913364 | LB:    6809.97 | UB:    6840.97 | Gap:   0.46% | Q: 568914 | Time: 00:51:56 | Speed:  3822.8 nodes/s
+Nodes: 11932814 | LB:    6809.98 | UB:    6840.97 | Gap:   0.46% | Q: 568239 | Time: 00:52:01 | Speed:  3822.9 nodes/s
+Nodes: 11950587 | LB:    6809.99 | UB:    6840.97 | Gap:   0.45% | Q: 567804 | Time: 00:52:06 | Speed:  3822.5 nodes/s
+Nodes: 11970058 | LB:    6809.99 | UB:    6840.97 | Gap:   0.45% | Q: 567085 | Time: 00:52:11 | Speed:  3822.6 nodes/s
+Nodes: 11987410 | LB:    6810.00 | UB:    6840.97 | Gap:   0.45% | Q: 566560 | Time: 00:52:16 | Speed:  3822.0 nodes/s
+Nodes: 12007022 | LB:    6810.01 | UB:    6840.97 | Gap:   0.45% | Q: 566556 | Time: 00:52:21 | Speed:  3822.2 nodes/s
+Nodes: 12024461 | LB:    6810.02 | UB:    6840.97 | Gap:   0.45% | Q: 566037 | Time: 00:52:26 | Speed:  3821.6 nodes/s
+Nodes: 12043856 | LB:    6810.03 | UB:    6840.97 | Gap:   0.45% | Q: 565641 | Time: 00:52:31 | Speed:  3821.7 nodes/s
+Nodes: 12061146 | LB:    6810.03 | UB:    6840.97 | Gap:   0.45% | Q: 565112 | Time: 00:52:36 | Speed:  3821.1 nodes/s
+Nodes: 12080638 | LB:    6810.04 | UB:    6840.97 | Gap:   0.45% | Q: 564924 | Time: 00:52:41 | Speed:  3821.3 nodes/s
+Nodes: 12098187 | LB:    6810.05 | UB:    6840.97 | Gap:   0.45% | Q: 564364 | Time: 00:52:46 | Speed:  3820.8 nodes/s
+Nodes: 12117108 | LB:    6810.06 | UB:    6840.97 | Gap:   0.45% | Q: 563915 | Time: 00:52:51 | Speed:  3820.7 nodes/s
+Nodes: 12135113 | LB:    6810.06 | UB:    6840.97 | Gap:   0.45% | Q: 563413 | Time: 00:52:56 | Speed:  3820.4 nodes/s
+Nodes: 12154215 | LB:    6810.07 | UB:    6840.97 | Gap:   0.45% | Q: 563228 | Time: 00:53:01 | Speed:  3820.3 nodes/s
+Nodes: 12172033 | LB:    6810.08 | UB:    6840.97 | Gap:   0.45% | Q: 562580 | Time: 00:53:06 | Speed:  3819.9 nodes/s
+Nodes: 12190907 | LB:    6810.09 | UB:    6840.97 | Gap:   0.45% | Q: 562135 | Time: 00:53:11 | Speed:  3819.9 nodes/s
+Nodes: 12208903 | LB:    6810.10 | UB:    6840.97 | Gap:   0.45% | Q: 561615 | Time: 00:53:16 | Speed:  3819.5 nodes/s
+Nodes: 12227538 | LB:    6810.11 | UB:    6840.97 | Gap:   0.45% | Q: 561281 | Time: 00:53:21 | Speed:  3819.4 nodes/s
+Nodes: 12246180 | LB:    6810.11 | UB:    6840.97 | Gap:   0.45% | Q: 560943 | Time: 00:53:26 | Speed:  3819.2 nodes/s
+Nodes: 12264362 | LB:    6810.12 | UB:    6840.97 | Gap:   0.45% | Q: 560548 | Time: 00:53:31 | Speed:  3818.9 nodes/s
+Nodes: 12282889 | LB:    6810.13 | UB:    6840.97 | Gap:   0.45% | Q: 560015 | Time: 00:53:36 | Speed:  3818.7 nodes/s
+Nodes: 12300942 | LB:    6810.14 | UB:    6840.97 | Gap:   0.45% | Q: 559801 | Time: 00:53:41 | Speed:  3818.4 nodes/s
+Nodes: 12319529 | LB:    6810.15 | UB:    6840.97 | Gap:   0.45% | Q: 558996 | Time: 00:53:46 | Speed:  3818.2 nodes/s
+Nodes: 12337649 | LB:    6810.15 | UB:    6840.97 | Gap:   0.45% | Q: 558753 | Time: 00:53:51 | Speed:  3817.9 nodes/s
+Nodes: 12356075 | LB:    6810.16 | UB:    6840.97 | Gap:   0.45% | Q: 558215 | Time: 00:53:56 | Speed:  3817.7 nodes/s
+Nodes: 12373661 | LB:    6810.17 | UB:    6840.97 | Gap:   0.45% | Q: 557828 | Time: 00:54:01 | Speed:  3817.2 nodes/s
+Nodes: 12392392 | LB:    6810.18 | UB:    6840.97 | Gap:   0.45% | Q: 557300 | Time: 00:54:06 | Speed:  3817.1 nodes/s
+Nodes: 12410298 | LB:    6810.18 | UB:    6840.97 | Gap:   0.45% | Q: 556954 | Time: 00:54:11 | Speed:  3816.7 nodes/s
+Nodes: 12429099 | LB:    6810.19 | UB:    6840.97 | Gap:   0.45% | Q: 556422 | Time: 00:54:16 | Speed:  3816.7 nodes/s
+Nodes: 12446699 | LB:    6810.20 | UB:    6840.97 | Gap:   0.45% | Q: 556143 | Time: 00:54:21 | Speed:  3816.2 nodes/s
+Nodes: 12465759 | LB:    6810.21 | UB:    6840.97 | Gap:   0.45% | Q: 555506 | Time: 00:54:26 | Speed:  3816.2 nodes/s
+Nodes: 12483227 | LB:    6810.22 | UB:    6840.97 | Gap:   0.45% | Q: 554989 | Time: 00:54:31 | Speed:  3815.7 nodes/s
+Nodes: 12502311 | LB:    6810.22 | UB:    6840.97 | Gap:   0.45% | Q: 554277 | Time: 00:54:36 | Speed:  3815.7 nodes/s
+Nodes: 12519665 | LB:    6810.23 | UB:    6840.97 | Gap:   0.45% | Q: 553824 | Time: 00:54:41 | Speed:  3815.1 nodes/s
+Nodes: 12538897 | LB:    6810.24 | UB:    6840.97 | Gap:   0.45% | Q: 553440 | Time: 00:54:46 | Speed:  3815.2 nodes/s
+Nodes: 12556262 | LB:    6810.25 | UB:    6840.97 | Gap:   0.45% | Q: 553020 | Time: 00:54:51 | Speed:  3814.7 nodes/s
+Nodes: 12575452 | LB:    6810.25 | UB:    6840.97 | Gap:   0.45% | Q: 552433 | Time: 00:54:56 | Speed:  3814.7 nodes/s
+Nodes: 12593054 | LB:    6810.26 | UB:    6840.97 | Gap:   0.45% | Q: 552031 | Time: 00:55:01 | Speed:  3814.2 nodes/s
+Nodes: 12612109 | LB:    6810.27 | UB:    6840.97 | Gap:   0.45% | Q: 551462 | Time: 00:55:06 | Speed:  3814.2 nodes/s
+Nodes: 12629126 | LB:    6810.28 | UB:    6840.97 | Gap:   0.45% | Q: 551003 | Time: 00:55:11 | Speed:  3813.6 nodes/s
+Nodes: 12648807 | LB:    6810.28 | UB:    6840.97 | Gap:   0.45% | Q: 550624 | Time: 00:55:16 | Speed:  3813.8 nodes/s
+Nodes: 12665792 | LB:    6810.29 | UB:    6840.97 | Gap:   0.45% | Q: 550034 | Time: 00:55:21 | Speed:  3813.1 nodes/s
+Nodes: 12685344 | LB:    6810.30 | UB:    6840.97 | Gap:   0.45% | Q: 549516 | Time: 00:55:26 | Speed:  3813.3 nodes/s
+Nodes: 12702353 | LB:    6810.31 | UB:    6840.97 | Gap:   0.45% | Q: 548654 | Time: 00:55:31 | Speed:  3812.7 nodes/s
+Nodes: 12721980 | LB:    6810.32 | UB:    6840.97 | Gap:   0.45% | Q: 548254 | Time: 00:55:36 | Speed:  3812.8 nodes/s
+Nodes: 12739068 | LB:    6810.32 | UB:    6840.97 | Gap:   0.45% | Q: 547894 | Time: 00:55:41 | Speed:  3812.2 nodes/s
+Nodes: 12758319 | LB:    6810.33 | UB:    6840.97 | Gap:   0.45% | Q: 547210 | Time: 00:55:46 | Speed:  3812.3 nodes/s
+Nodes: 12775779 | LB:    6810.34 | UB:    6840.97 | Gap:   0.45% | Q: 547047 | Time: 00:55:51 | Speed:  3811.8 nodes/s
+Nodes: 12794703 | LB:    6810.35 | UB:    6840.97 | Gap:   0.45% | Q: 545879 | Time: 00:55:56 | Speed:  3811.8 nodes/s
+Nodes: 12811825 | LB:    6810.35 | UB:    6840.97 | Gap:   0.45% | Q: 545219 | Time: 00:56:01 | Speed:  3811.2 nodes/s
+Nodes: 12831548 | LB:    6810.36 | UB:    6840.97 | Gap:   0.45% | Q: 544851 | Time: 00:56:06 | Speed:  3811.4 nodes/s
+Nodes: 12848491 | LB:    6810.37 | UB:    6840.97 | Gap:   0.45% | Q: 544510 | Time: 00:56:11 | Speed:  3810.7 nodes/s
+Nodes: 12868340 | LB:    6810.37 | UB:    6840.97 | Gap:   0.45% | Q: 544169 | Time: 00:56:16 | Speed:  3811.0 nodes/s
+Nodes: 12885186 | LB:    6810.38 | UB:    6840.97 | Gap:   0.45% | Q: 543566 | Time: 00:56:21 | Speed:  3810.3 nodes/s
+Nodes: 12905027 | LB:    6810.39 | UB:    6840.97 | Gap:   0.45% | Q: 543165 | Time: 00:56:26 | Speed:  3810.5 nodes/s
+Nodes: 12921950 | LB:    6810.40 | UB:    6840.97 | Gap:   0.45% | Q: 542456 | Time: 00:56:31 | Speed:  3809.9 nodes/s
+Nodes: 12941799 | LB:    6810.40 | UB:    6840.97 | Gap:   0.45% | Q: 541682 | Time: 00:56:36 | Speed:  3810.1 nodes/s
+Nodes: 12958420 | LB:    6810.41 | UB:    6840.97 | Gap:   0.45% | Q: 541260 | Time: 00:56:41 | Speed:  3809.4 nodes/s
+Nodes: 12978082 | LB:    6810.42 | UB:    6840.97 | Gap:   0.45% | Q: 540451 | Time: 00:56:46 | Speed:  3809.6 nodes/s
+Nodes: 12994718 | LB:    6810.43 | UB:    6840.97 | Gap:   0.45% | Q: 539756 | Time: 00:56:51 | Speed:  3808.9 nodes/s
+Nodes: 13014392 | LB:    6810.44 | UB:    6840.97 | Gap:   0.45% | Q: 539048 | Time: 00:56:56 | Speed:  3809.0 nodes/s
+Nodes: 13031173 | LB:    6810.44 | UB:    6840.97 | Gap:   0.45% | Q: 538702 | Time: 00:57:01 | Speed:  3808.4 nodes/s
+Nodes: 13051381 | LB:    6810.45 | UB:    6840.97 | Gap:   0.45% | Q: 538065 | Time: 00:57:06 | Speed:  3808.7 nodes/s
+Nodes: 13067387 | LB:    6810.46 | UB:    6840.97 | Gap:   0.45% | Q: 537254 | Time: 00:57:11 | Speed:  3807.8 nodes/s
+
+======================================================================
+SOLVE COMPLETE
+======================================================================
+Problem: gen-ip054
+Status: Solved
+Optimal Solution: 6840.965642
+Total Nodes Explored (across all ranks): 13088329
+Total Runtime: 3436.32s
+======================================================================
+
+Saved NumPy solution to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.npy
+Saved text solution summary to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.txt
+
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 16:17:30 IST 2026
+========================================================================
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ ^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ ^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ sbatch submit_job.sh
+Submitted batch job 19476
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       0:05      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       0:07      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       0:08      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       0:09      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       0:09      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+Total Nodes Explored (across all ranks): 13088329
+Total Runtime: 3436.32s
+======================================================================
+
+Saved NumPy solution to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.npy
+Saved text solution summary to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.txt
+
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 16:17:30 IST 2026
+========================================================================
+
+==> bnb_parallel_19476.out <==
+======================================================================
+Problem: markshare_4_0
+Total MPI Processes (Ranks): 48
+Instance File: markshare_4_0.mps.gz
+Time Limit: NONE
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 3082.000000
+^[[A^[[A^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+Total Nodes Explored (across all ranks): 13088329
+Total Runtime: 3436.32s
+======================================================================
+
+Saved NumPy solution to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.npy
+Saved text solution summary to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.txt
+
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 16:17:30 IST 2026
+========================================================================
+
+==> bnb_parallel_19476.out <==
+======================================================================
+Problem: markshare_4_0
+Total MPI Processes (Ranks): 48
+Instance File: markshare_4_0.mps.gz
+Time Limit: NONE
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 3082.000000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+Total Nodes Explored (across all ranks): 13088329
+Total Runtime: 3436.32s
+======================================================================
+
+Saved NumPy solution to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.npy
+Saved text solution summary to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.txt
+
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 16:17:30 IST 2026
+========================================================================
+
+==> bnb_parallel_19476.out <==
+======================================================================
+Problem: markshare_4_0
+Total MPI Processes (Ranks): 48
+Instance File: markshare_4_0.mps.gz
+Time Limit: NONE
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 3082.000000
+^C
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       3:54      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       3:56      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       3:57      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       3:57      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ squeue -u shahrukh.anjum
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             19476     short bnb_para shahrukh  R       3:58      1 cn1
+(viren) [shahrukh.anjum@mn1 Branch_Bound_algo]$ tail -f bnb_parallel_*.out
+==> bnb_parallel_19462.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 13:08:26 IST 2026
+========================================================================
+
+==> bnb_parallel_19464.out <==
+Activating virtual environment 'viren'...
+Python location: /home/shahrukh.anjum/Branch_Bound_algo/viren/bin/python
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:37:23 IST 2026
+========================================================================
+
+==> bnb_parallel_19465.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:43:48 IST 2026
+========================================================================
+
+==> bnb_parallel_19466.out <==
+Python version: Python 3.6.8
+Pip list inside job:
+MPI4Py package verification:
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 14:53:01 IST 2026
+========================================================================
+
+==> bnb_parallel_19467.out <==
+tqdm       4.68.3
+MPI4Py package verification:
+mpi4py initialized successfully. Rank: 0 Size: 1
+
+Executing parallel solve...
+Command: mpirun python main_mpi.py --instance benchmark/gen-ip054.mps.gz
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 15:02:00 IST 2026
+========================================================================
+
+==> bnb_parallel_19468.out <==
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 7879.276924
+  → New incumbent: 7779.336591
+  → New incumbent: 7704.234598
+  → New incumbent: 7361.664990
+  → New incumbent: 7198.139484
+  → New incumbent: 7141.397851
+  → New incumbent: 7078.059812
+  → New incumbent: 7070.483254
+  → New incumbent: 7041.674834
+
+==> bnb_parallel_19469.out <==
+Nodes:  357133 | LB:    6792.54 | UB:    6840.97 | Gap:   0.71% | Q: 226056 | Time: 00:01:27 | Speed:  4086.9 nodes/s
+Nodes:  374063 | LB:    6792.72 | UB:    6840.97 | Gap:   0.71% | Q: 233610 | Time: 00:01:32 | Speed:  4048.5 nodes/s
+Nodes:  399229 | LB:    6792.97 | UB:    6840.97 | Gap:   0.71% | Q: 244261 | Time: 00:01:37 | Speed:  4098.7 nodes/s
+Nodes:  416200 | LB:    6793.13 | UB:    6840.97 | Gap:   0.70% | Q: 251324 | Time: 00:01:42 | Speed:  4064.1 nodes/s
+Nodes:  441389 | LB:    6793.34 | UB:    6840.97 | Gap:   0.70% | Q: 261409 | Time: 00:01:47 | Speed:  4109.2 nodes/s
+Nodes:  458388 | LB:    6793.50 | UB:    6840.97 | Gap:   0.70% | Q: 268349 | Time: 00:01:52 | Speed:  4077.6 nodes/s
+Nodes:  483521 | LB:    6793.71 | UB:    6840.97 | Gap:   0.70% | Q: 277738 | Time: 00:01:57 | Speed:  4118.0 nodes/s
+Nodes:  500461 | LB:    6793.84 | UB:    6840.97 | Gap:   0.69% | Q: 283860 | Time: 00:02:02 | Speed:  4088.0 nodes/s
+Nodes:  525766 | LB:    6794.04 | UB:    6840.97 | Gap:   0.69% | Q: 292756 | Time: 00:02:07 | Speed:  4126.1 nodes/s
+Nodes:  542688 | LB:    6794.17 | UB:    6840.97 | Gap:   0.69% | Q: 298766 | Time: 00:02:12 | Speed:  4097.9 nodes/s
+
+==> bnb_parallel_19471.out <==
+Total Nodes Explored (across all ranks): 13088329
+Total Runtime: 3436.32s
+======================================================================
+
+Saved NumPy solution to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.npy
+Saved text solution summary to: /home/shahrukh.anjum/Branch_Bound_algo/solutions/gen-ip054_mpi_solution.txt
+
+------------------------------------------------------------------------
+Job finished at: Mon Jun 29 16:17:30 IST 2026
+========================================================================
+
+==> bnb_parallel_19476.out <==
+======================================================================
+Problem: markshare_4_0
+Total MPI Processes (Ranks): 48
+Instance File: markshare_4_0.mps.gz
+Time Limit: NONE
+======================================================================
+
+Warning: HiGHS not available, using scipy.optimize.milp
+Rank 0 initiating Bootstrap tree partitioning across 48 processes...
+  → New incumbent: 3082.000000
+

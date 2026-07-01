@@ -1,0 +1,5 @@
+Instance: markshare_4_0.mps
+Optimal Solution: 22.000000
+Gap: 0.00%
+Total Nodes Explored: 157582
+Total Time: 300.00s

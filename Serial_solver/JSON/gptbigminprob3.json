@@ -1,0 +1,92 @@
+{
+  "name": "Easy MILP Min Test",
+  "sense": "minimize",
+  "num_variables": 30,
+  "num_constraints": 20,
+
+  "objective": [
+    1, 5, 9,
+    2, 6, 10,
+    1, 4, 8,
+    3, 7, 9,
+    2, 5, 8,
+    1, 3, 7,
+    4, 6, 9,
+    2, 5, 8,
+    1, 4, 7,
+    3, 6, 10
+  ],
+
+  "variables": [
+    {"name": "x[0]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[1]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[2]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[3]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[4]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[5]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[6]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[7]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[8]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[9]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[10]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[11]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[12]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[13]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[14]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[15]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[16]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[17]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[18]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[19]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[20]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[21]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[22]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[23]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[24]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[25]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[26]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[27]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[28]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[29]", "lower": 0, "upper": 10, "type": "integer"}
+  ],
+
+  "constraints": [
+    {"name": "C1", "type": "=", "coefficients": [1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 10},
+    {"name": "C2", "type": "=", "coefficients": [0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 8},
+    {"name": "C3", "type": "=", "coefficients": [0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 7},
+    {"name": "C4", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 9},
+    {"name": "C5", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 6},
+    {"name": "C6", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 5},
+    {"name": "C7", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0], "rhs": 4},
+    {"name": "C8", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0], "rhs": 3},
+    {"name": "C9", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0], "rhs": 8},
+    {"name": "C10", "type": "=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1], "rhs": 10},
+
+    {"name": "C11", "type": "<=", "coefficients": [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 10},
+    {"name": "C12", "type": "<=", "coefficients": [0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 8},
+    {"name": "C13", "type": "<=", "coefficients": [0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 7},
+    {"name": "C14", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 9},
+    {"name": "C15", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 6},
+    {"name": "C16", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "rhs": 5},
+    {"name": "C17", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0], "rhs": 4},
+    {"name": "C18", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0], "rhs": 3},
+    {"name": "C19", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0], "rhs": 8},
+    {"name": "C20", "type": "<=", "coefficients": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0], "rhs": 10}
+  ],
+
+  "solution": {
+    "objective_value": 137,
+    "variables": {
+      "x[0]": 10, "x[1]": 0, "x[2]": 0,
+      "x[3]": 9, "x[4]": 0, "x[5]": 0,
+      "x[6]": 8, "x[7]": 0, "x[8]": 0,
+      "x[9]": 7, "x[10]": 0, "x[11]": 0,
+      "x[12]": 6, "x[13]": 0, "x[14]": 0,
+      "x[15]": 5, "x[16]": 0, "x[17]": 0,
+      "x[18]": 4, "x[19]": 0, "x[20]": 0,
+      "x[21]": 3, "x[22]": 0, "x[23]": 0,
+      "x[24]": 2, "x[25]": 0, "x[26]": 0,
+      "x[27]": 10, "x[28]": 0, "x[29]": 0
+    }
+  }
+}

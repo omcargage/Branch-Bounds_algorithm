@@ -1,0 +1,76 @@
+{
+  "name": "Small Integer MILP Max",
+  "sense": "maximize",
+  "num_variables": 10,
+  "num_constraints": 6,
+
+  "objective": [12, 8, 10, 6, 9, 7, 5, 4, 11, 3],
+
+  "variables": [
+    {"name": "x[0]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[1]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[2]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[3]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[4]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[5]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[6]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[7]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[8]", "lower": 0, "upper": 10, "type": "integer"},
+    {"name": "x[9]", "lower": 0, "upper": 10, "type": "integer"}
+  ],
+
+  "constraints": [
+    {
+      "name": "C1",
+      "type": "<=",
+      "coefficients": [2, 1, 3, 1, 2, 1, 1, 1, 2, 1],
+      "rhs": 20
+    },
+    {
+      "name": "C2",
+      "type": "<=",
+      "coefficients": [1, 2, 1, 2, 1, 2, 1, 1, 1, 1],
+      "rhs": 18
+    },
+    {
+      "name": "C3",
+      "type": "<=",
+      "coefficients": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0],
+      "rhs": 12
+    },
+    {
+      "name": "C4",
+      "type": "<=",
+      "coefficients": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1],
+      "rhs": 10
+    },
+    {
+      "name": "C5",
+      "type": ">=",
+      "coefficients": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+      "rhs": 8
+    },
+    {
+      "name": "C6",
+      "type": "<=",
+      "coefficients": [3, 2, 2, 1, 2, 1, 1, 1, 3, 1],
+      "rhs": 25
+    }
+  ],
+
+  "solution": {
+    "objective_value": 118,
+    "variables": {
+      "x[0]": 5,
+      "x[1]": 0,
+      "x[2]": 2,
+      "x[3]": 0,
+      "x[4]": 0,
+      "x[5]": 0,
+      "x[6]": 0,
+      "x[7]": 0,
+      "x[8]": 3,
+      "x[9]": 0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Production Planning Example",
+  "sense": "minimize",
+  "num_variables": 3,
+  "num_constraints": 3,
+  
+  "objective": [2.5, 3.2, 4.1],
+  
+  "variables": [
+    {
+      "name": "x[0]",
+      "lower": 0,
+      "upper": 100,
+      "type": "continuous"
+    },
+    {
+      "name": "x[1]",
+      "lower": 0,
+      "upper": 50,
+      "type": "integer"
+    },
+    {
+      "name": "x[2]",
+      "lower": 0,
+      "upper": 1,
+      "type": "binary"
+    }
+  ],
+  
+  "constraints": [
+    {
+      "name": "C1",
+      "type": "<=",
+      "coefficients": [1.0, 2.0, 1.0],
+      "rhs": 10.0
+    },
+    {
+      "name": "C2",
+      "type": ">=",
+      "coefficients": [3.0, 1.0, 0.0],
+      "rhs": 5.0
+    },
+    {
+      "name": "C3",
+      "type": "=",
+      "coefficients": [1.0, 0.0, -1.0],
+      "rhs": 3.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Small Knapsack",
+  "sense": "maximize",
+  "num_variables": 4,
+  "num_constraints": 1,
+  "objective": [10, 6, 8, 4],
+  "variables": [
+    {"name": "x[0]", "lower": 0, "upper": 1, "type": "binary"},
+    {"name": "x[1]", "lower": 0, "upper": 1, "type": "binary"},
+    {"name": "x[2]", "lower": 0, "upper": 1, "type": "binary"},
+    {"name": "x[3]", "lower": 0, "upper": 1, "type": "binary"}
+  ],
+  "constraints": [
+    {
+      "name": "Capacity",
+      "type": "<=",
+      "coefficients": [5, 3, 4, 2],
+      "rhs": 9
+    }
+  ],
+  "solution": {
+    "objective_value": 18,
+    "variables": {
+      "x[0]": 1,
+      "x[1]": 0,
+      "x[2]": 1,
+      "x[3]": 0
+    }
+  }
+}

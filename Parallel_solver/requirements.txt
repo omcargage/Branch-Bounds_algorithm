@@ -1,0 +1,5 @@
+numpy>=1.21.0
+scipy>=1.7.0
+tqdm>=4.60.0
+mpi4py>=3.1.0
+openpyxl>=3.0.0
