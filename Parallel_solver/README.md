@@ -21,7 +21,7 @@ The solver runs asynchronously on compute clusters (HPC) or multi-core local mac
 
 1. **Clone the Repository**:
    ```bash
-   git clone <repository_url>
+   git clone <https://github.com/omcargage/Branch-Bounds_algorithm>
    cd Branch_Bound_algo
    ```
 
